@@ -1,0 +1,4 @@
+cand,train_time_s,load_lat_mean_ms,migrated_GB,hot_hit_rate
+price0.25,129.119,33.501,14.138,0.402
+price0.5,129.321,33.976,14.129,0.302
+price1.0,121.883,33.349,11.113,0.263

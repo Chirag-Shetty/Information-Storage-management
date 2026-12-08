@@ -1,0 +1,17 @@
+{
+ "host": {
+  "platform": "Windows-11-10.0.26100-SP0",
+  "cpu_count": 16
+ },
+ "write_MBps_fsync": 677.7385135818469,
+ "seq_read_MBps_(page-cache-warm, upper bound)": 1180.6609578177115,
+ "rand_read_4KiB_latency_ms_(warm cache)": {
+  "p50": 0.013350043445825577,
+  "p99": 0.0426229741424321
+ },
+ "torch_cpu_train_step_s_batch128_cifar_shaped_synthetic": {
+  "p50": 0.08836385002359748,
+  "mean": 0.08869871500064619
+ },
+ "torch": "2.13.0+cpu"
+}
