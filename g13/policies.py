@@ -244,7 +244,11 @@ class ContextAwarePolicy(Policy):
     def _state(self, u, tier, pr, ds_X_row, u_row, cls_idx, is_new):
         acc_mb = float(u_row[-1])      # observed mean request size of the unit's dataset (MB)
         size_mb = u.size / MB
-        density = pr * acc_mb / size_mb
+        # economic density: expected read-time saved per GB per epoch if the unit lived in HOT instead of COLD
+        # (seconds / GB / epoch). Hardware-aware and independent of request size or request rate.
+        acc_b = max(acc_mb * MB, 1.0)
+        saving = self.sim.read_cost(COLD, acc_b) - self.sim.read_cost(HOT, acc_b)
+        density = pr * saving / (u.size / GB)
         slow = u_row[12]
         trend = (pr + 0.1) / (slow + 0.1)
         hot_used = self.sim.used[HOT] / self.sim.tiers[HOT].capacity
@@ -408,3 +412,67 @@ class ContextAwarePolicy(Policy):
         return (f"{u.dataset}[{u.idx}] {TIER_NAMES[src]}->{TIER_NAMES[dst]}: behaviour={cls} ({inf['conf']:.0%}), "
                 f"predicted {inf['pr']:.2f} reads/epoch, density {inf['density']:.3f}, trend {trend}; "
                 f"Q[H/W/C]=[{q[0]:.2f},{q[1]:.2f},{q[2]:.2f}]; {why}")
+
+
+# --------------------------------------------------------------------------- extra baselines (isolate ML / RL contributions)
+def _gated_targets(sim, rates: dict, last_move_epoch: dict, epoch: int, min_dwell=2, gate=2.0):
+    """Knapsack placement from per-unit expected reads, filtered by an explicit migration-economics gate.
+
+    A unit moves only if (a) it has dwelled >= min_dwell epochs and (b) the expected one-epoch read-time saving of the move
+    exceeds `gate` x the foreground stall the migration will cause (interference x copy time). This is the same economic
+    reasoning the RL agent learns implicitly, but written down by hand."""
+    units = list(sim.units.values())
+    ideal = ideal_tiers(units, rates, sim.tiers)
+    target = {}
+    for u in units:
+        cur, tgt = sim.tier_of[u.uid], ideal[u.uid]
+        if tgt == cur:
+            continue
+        if epoch - last_move_epoch.get(u.uid, -99) < min_dwell:
+            continue
+        r = rates.get(u.uid, 0.0)
+        saving = r * (sim.read_cost(cur, u.access_bytes) - sim.read_cost(tgt, u.access_bytes))
+        stall = sim.migration_time(cur, tgt, u.size) * sim.cfg.migration_interference
+        if tgt > cur:                     # demotion frees fast capacity: allowed when the unit is (almost) unused
+            if r > 0.5:
+                continue
+        elif saving < gate * stall:
+            continue
+        target[u.uid] = tgt
+    return target
+
+
+class PredGreedy(Policy):
+    """XGBoost next-epoch predictor + greedy knapsack + migration-economics gate. No RL, no classifier-driven state."""
+    name = "PredGreedy"
+
+    def __init__(self, models, use_classifier=True):
+        self.models, self.use_classifier = models, use_classifier
+
+    def attach(self, sim):
+        super().attach(sim)
+
+    def choose_ingest_tier(self, unit, tick, ctx):
+        return WARM if self.sim.fits(WARM, unit.size) else COLD
+
+    def on_epoch_end(self, snap, ctx, ep_read_time):
+        sim = self.sim
+        probs = self.models.class_probs(snap)
+        pr = self.models.predict_rates(snap, probs, self.use_classifier)
+        rates = {int(u): float(p) for u, p in zip(snap.uids, pr)}
+        tg = _gated_targets(sim, rates, sim.last_move_epoch, snap.epoch)
+        cur = dict(sim.tier_of)
+        cur.update(tg)
+        _apply_targets(sim, {u: t for u, t in cur.items() if sim.tier_of[u] != t}, snap.epoch, "PredGreedy")
+
+
+class FreqTierGated(FreqTiering):
+    """FreqTier heat ranking with the same dwell + economics gate as PredGreedy (isolates the value of ML prediction)."""
+    name = "FreqTier-Gated"
+
+    def on_epoch_end(self, snap, ctx, ep_read_time):
+        sim = self.sim
+        for uid in sim.units:
+            self.heat[uid] = self.alpha * snap.u_reads.get(uid, 0) + (1 - self.alpha) * self.heat.get(uid, 0.0)
+        tg = _gated_targets(sim, dict(self.heat), sim.last_move_epoch, snap.epoch)
+        _apply_targets(sim, tg, snap.epoch, "FreqTier-Gated")

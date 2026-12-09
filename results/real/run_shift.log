@@ -1,0 +1,201 @@
+[shift5000] T=1500 units=167 total=9.90GB reads=4375 | adaptation window 600 ticks, eval window 900
+   done in 54s
+   Ours-zeroshot          time      83.0  lat     36.8ms  mig     14.6GB  hot 0.41
+   Ours                   time      94.3  lat     27.8ms  mig     29.1GB  hot 0.46
+   PredGreedy             time      74.2  lat     49.9ms  mig     11.3GB  hot 0.37
+   FreqTier-Gated         time      74.3  lat     50.2ms  mig     11.3GB  hot 0.41
+   FreqTier               time     123.2  lat     29.1ms  mig     65.4GB  hot 0.71
+   LRU                    time     116.3  lat     19.2ms  mig    112.7GB  hot 0.66
+   Static                 time      81.6  lat     63.4ms  mig      0.0GB  hot 0.48
+   Oracle                 time     131.5  lat      5.6ms  mig     59.3GB  hot 0.97
+[shift5001] T=1500 units=229 total=14.18GB reads=4622 | adaptation window 600 ticks, eval window 900
+   done in 81s
+   Ours-zeroshot          time     131.2  lat     84.5ms  mig     32.2GB  hot 0.27
+   Ours                   time     122.6  lat     88.1ms  mig     25.5GB  hot 0.18
+   PredGreedy             time     167.2  lat    160.4ms  mig     15.0GB  hot 0.12
+   FreqTier-Gated         time     140.1  lat    129.9ms  mig     14.0GB  hot 0.24
+   FreqTier               time     182.3  lat     73.3ms  mig    101.6GB  hot 0.42
+   LRU                    time     278.3  lat     60.1ms  mig    451.3GB  hot 0.29
+   Static                 time     134.6  lat    134.6ms  mig      0.0GB  hot 0.35
+   Oracle                 time     182.5  lat     20.0ms  mig    115.9GB  hot 0.74
+[shift5002] T=1500 units=172 total=9.10GB reads=3442 | adaptation window 600 ticks, eval window 900
+   done in 62s
+   Ours-zeroshot          time      84.2  lat     66.5ms  mig      5.7GB  hot 0.34
+   Ours                   time     104.4  lat     74.9ms  mig     18.7GB  hot 0.19
+   PredGreedy             time     105.5  lat    103.4ms  mig      6.2GB  hot 0.08
+   FreqTier-Gated         time     102.2  lat     92.6ms  mig      9.9GB  hot 0.29
+   FreqTier               time     166.4  lat     51.4ms  mig     94.2GB  hot 0.45
+   LRU                    time     288.4  lat     66.8ms  mig    287.2GB  hot 0.22
+   Static                 time      76.6  lat     71.6ms  mig      0.0GB  hot 0.10
+   Oracle                 time     181.6  lat      9.7ms  mig    103.1GB  hot 0.72
+[shift5003] T=1500 units=178 total=17.63GB reads=4021 | adaptation window 600 ticks, eval window 900
+   done in 54s
+   Ours-zeroshot          time     204.7  lat    121.3ms  mig     63.0GB  hot 0.36
+   Ours                   time     163.1  lat     96.0ms  mig     53.8GB  hot 0.39
+   PredGreedy             time     189.2  lat    182.8ms  mig     22.8GB  hot 0.24
+   FreqTier-Gated         time     149.3  lat    134.1ms  mig     22.6GB  hot 0.36
+   FreqTier               time     232.9  lat     81.2ms  mig    131.8GB  hot 0.60
+   LRU                    time     275.8  lat     69.0ms  mig    352.0GB  hot 0.49
+   Static                 time     159.6  lat    169.6ms  mig      0.0GB  hot 0.30
+   Oracle                 time     225.7  lat     19.0ms  mig    140.1GB  hot 0.82
+[shift5004] T=1500 units=140 total=19.52GB reads=2913 | adaptation window 600 ticks, eval window 900
+   done in 44s
+   Ours-zeroshot          time     134.5  lat     74.3ms  mig     43.0GB  hot 0.30
+   Ours                   time     166.2  lat     47.4ms  mig     82.8GB  hot 0.31
+   PredGreedy             time     112.5  lat     94.1ms  mig     15.1GB  hot 0.36
+   FreqTier-Gated         time     104.9  lat     78.5ms  mig     16.9GB  hot 0.45
+   FreqTier               time     183.5  lat     53.1ms  mig     97.0GB  hot 0.74
+   LRU                    time     161.9  lat     30.1ms  mig    157.7GB  hot 0.78
+   Static                 time     162.1  lat    167.4ms  mig      0.0GB  hot 0.37
+   Oracle                 time     180.6  lat      9.2ms  mig     98.4GB  hot 0.94
+[shift5005] T=1500 units=149 total=27.60GB reads=3765 | adaptation window 600 ticks, eval window 900
+   done in 44s
+   Ours-zeroshot          time     179.0  lat     77.2ms  mig     71.2GB  hot 0.38
+   Ours                   time     137.0  lat     87.5ms  mig     39.6GB  hot 0.25
+   PredGreedy             time     153.3  lat    141.6ms  mig     15.6GB  hot 0.29
+   FreqTier-Gated         time     155.5  lat    141.5ms  mig     18.0GB  hot 0.31
+   FreqTier               time     356.0  lat     69.1ms  mig    259.2GB  hot 0.68
+   LRU                    time     406.2  lat     59.7ms  mig    506.8GB  hot 0.61
+   Static                 time     113.9  lat    114.2ms  mig      0.0GB  hot 0.45
+   Oracle                 time     392.1  lat     14.7ms  mig    256.7GB  hot 0.89
+[shift5006] T=1500 units=165 total=17.99GB reads=3128 | adaptation window 600 ticks, eval window 900
+   done in 40s
+   Ours-zeroshot          time     136.7  lat     68.9ms  mig     36.2GB  hot 0.25
+   Ours                   time     163.4  lat     63.6ms  mig     59.7GB  hot 0.28
+   PredGreedy             time     121.6  lat     87.6ms  mig     23.1GB  hot 0.25
+   FreqTier-Gated         time     141.0  lat     97.9ms  mig     27.9GB  hot 0.34
+   FreqTier               time     244.2  lat     62.9ms  mig    138.5GB  hot 0.62
+   LRU                    time     252.1  lat     51.2ms  mig    239.7GB  hot 0.61
+   Static                 time     120.4  lat     84.6ms  mig      0.0GB  hot 0.38
+   Oracle                 time     245.8  lat     16.0ms  mig    131.3GB  hot 0.95
+[shift5007] T=1500 units=111 total=12.18GB reads=2885 | adaptation window 600 ticks, eval window 900
+   done in 33s
+   Ours-zeroshot          time     139.0  lat     98.2ms  mig     19.5GB  hot 0.35
+   Ours                   time     183.6  lat    119.6ms  mig     40.3GB  hot 0.28
+   PredGreedy             time     178.5  lat    164.2ms  mig     21.8GB  hot 0.20
+   FreqTier-Gated         time     162.9  lat    147.7ms  mig     18.4GB  hot 0.42
+   FreqTier               time     193.3  lat     88.7ms  mig     94.0GB  hot 0.62
+   LRU                    time     341.6  lat     95.0ms  mig    340.4GB  hot 0.38
+   Static                 time     180.8  lat    172.8ms  mig      0.0GB  hot 0.13
+   Oracle                 time     207.0  lat     28.4ms  mig    111.3GB  hot 0.80
+[shift5008] T=1500 units=189 total=10.28GB reads=3384 | adaptation window 600 ticks, eval window 900
+   done in 58s
+   Ours-zeroshot          time     102.3  lat     39.2ms  mig     19.5GB  hot 0.36
+   Ours                   time     104.1  lat     45.9ms  mig     18.6GB  hot 0.26
+   PredGreedy             time      76.4  lat     55.5ms  mig     13.5GB  hot 0.19
+   FreqTier-Gated         time      99.9  lat     74.0ms  mig     15.3GB  hot 0.32
+   FreqTier               time     174.9  lat     52.3ms  mig     95.3GB  hot 0.53
+   LRU                    time     150.4  lat     31.1ms  mig    139.6GB  hot 0.50
+   Static                 time     146.2  lat    130.3ms  mig      0.0GB  hot 0.40
+   Oracle                 time     167.4  lat      8.0ms  mig     82.8GB  hot 0.90
+[shift5009] T=1500 units=133 total=29.22GB reads=2636 | adaptation window 600 ticks, eval window 900
+   done in 42s
+   Ours-zeroshot          time     219.1  lat    115.7ms  mig     74.5GB  hot 0.43
+   Ours                   time     220.5  lat    107.7ms  mig     77.1GB  hot 0.40
+   PredGreedy             time     223.7  lat    217.8ms  mig     29.6GB  hot 0.13
+   FreqTier-Gated         time     196.1  lat    179.2ms  mig     31.6GB  hot 0.25
+   FreqTier               time     362.0  lat    105.8ms  mig    243.3GB  hot 0.60
+   LRU                    time     427.8  lat     79.7ms  mig    528.4GB  hot 0.45
+   Static                 time     208.5  lat    221.6ms  mig      0.0GB  hot 0.38
+   Oracle                 time     389.3  lat     17.8ms  mig    246.7GB  hot 0.88
+[shift5010] T=1500 units=194 total=14.23GB reads=5666 | adaptation window 600 ticks, eval window 900
+   done in 63s
+   Ours-zeroshot          time     159.3  lat     89.8ms  mig     40.7GB  hot 0.20
+   Ours                   time     178.5  lat     98.3ms  mig     52.4GB  hot 0.15
+   PredGreedy             time     140.3  lat    123.7ms  mig     20.6GB  hot 0.22
+   FreqTier-Gated         time     143.9  lat    127.3ms  mig     20.0GB  hot 0.28
+   FreqTier               time     243.9  lat     90.2ms  mig    138.4GB  hot 0.36
+   LRU                    time     257.3  lat     55.4ms  mig    331.5GB  hot 0.31
+   Static                 time     227.5  lat    228.4ms  mig      0.0GB  hot 0.12
+   Oracle                 time     251.3  lat     19.4ms  mig    147.6GB  hot 0.82
+[shift5011] T=1500 units=163 total=14.11GB reads=3760 | adaptation window 600 ticks, eval window 900
+   done in 61s
+   Ours-zeroshot          time     142.4  lat     64.4ms  mig     45.7GB  hot 0.33
+   Ours                   time     152.5  lat     81.8ms  mig     34.2GB  hot 0.46
+   PredGreedy             time     106.1  lat     84.9ms  mig     15.5GB  hot 0.23
+   FreqTier-Gated         time      98.8  lat     75.0ms  mig     14.0GB  hot 0.33
+   FreqTier               time     199.3  lat     45.5ms  mig    117.9GB  hot 0.64
+   LRU                    time     208.8  lat     37.8ms  mig    190.8GB  hot 0.62
+   Static                 time     158.4  lat    150.6ms  mig      0.0GB  hot 0.24
+   Oracle                 time     206.3  lat     10.0ms  mig    111.4GB  hot 0.95
+[shift5012] T=1500 units=165 total=16.32GB reads=2856 | adaptation window 600 ticks, eval window 900
+   done in 46s
+   Ours-zeroshot          time     203.3  lat    137.5ms  mig     36.2GB  hot 0.36
+   Ours                   time     238.1  lat    152.2ms  mig     53.9GB  hot 0.32
+   PredGreedy             time     189.5  lat    166.6ms  mig     26.3GB  hot 0.34
+   FreqTier-Gated         time     165.0  lat    140.2ms  mig     26.3GB  hot 0.40
+   FreqTier               time     216.2  lat     88.8ms  mig    126.5GB  hot 0.57
+   LRU                    time     205.0  lat     54.9ms  mig    270.3GB  hot 0.55
+   Static                 time     269.0  lat    273.3ms  mig      0.0GB  hot 0.17
+   Oracle                 time     216.2  lat     27.7ms  mig    124.9GB  hot 0.89
+[shift5013] T=1500 units=145 total=19.48GB reads=2977 | adaptation window 600 ticks, eval window 900
+   done in 54s
+   Ours-zeroshot          time     149.0  lat     63.9ms  mig     48.1GB  hot 0.25
+   Ours                   time     213.1  lat     83.9ms  mig     92.7GB  hot 0.22
+   PredGreedy             time     142.6  lat    110.8ms  mig     29.8GB  hot 0.21
+   FreqTier-Gated         time     127.6  lat    115.2ms  mig     14.8GB  hot 0.26
+   FreqTier               time     170.8  lat     50.9ms  mig     94.9GB  hot 0.64
+   LRU                    time     176.3  lat     37.3ms  mig    205.7GB  hot 0.60
+   Static                 time     144.0  lat    149.0ms  mig      0.0GB  hot 0.34
+   Oracle                 time     173.5  lat      9.6ms  mig     90.1GB  hot 0.95
+[shift5014] T=1500 units=143 total=16.98GB reads=3393 | adaptation window 600 ticks, eval window 900
+   done in 55s
+   Ours-zeroshot          time     165.3  lat     64.2ms  mig     59.8GB  hot 0.53
+   Ours                   time     147.7  lat     64.9ms  mig     50.6GB  hot 0.42
+   PredGreedy             time     113.2  lat     92.4ms  mig     15.0GB  hot 0.42
+   FreqTier-Gated         time     110.5  lat     88.6ms  mig     15.5GB  hot 0.50
+   FreqTier               time     242.2  lat     61.6ms  mig    163.3GB  hot 0.63
+   LRU                    time     222.4  lat     41.1ms  mig    259.2GB  hot 0.63
+   Static                 time     177.3  lat    173.8ms  mig      0.0GB  hot 0.21
+   Oracle                 time     258.9  lat     12.4ms  mig    150.9GB  hot 0.94
+[shift5015] T=1500 units=142 total=19.31GB reads=2586 | adaptation window 600 ticks, eval window 900
+   done in 54s
+   Ours-zeroshot          time     115.6  lat     56.6ms  mig     36.3GB  hot 0.17
+   Ours                   time     135.5  lat     53.4ms  mig     47.7GB  hot 0.42
+   PredGreedy             time     118.7  lat     90.0ms  mig     25.5GB  hot 0.27
+   FreqTier-Gated         time     105.3  lat     90.0ms  mig     15.2GB  hot 0.26
+   FreqTier               time     217.7  lat     51.5ms  mig    136.6GB  hot 0.65
+   LRU                    time     184.4  lat     33.1ms  mig    183.9GB  hot 0.70
+   Static                 time     127.9  lat    138.3ms  mig      0.0GB  hot 0.13
+   Oracle                 time     220.2  lat      7.1ms  mig    123.7GB  hot 0.96
+[shift5016] T=1500 units=147 total=19.81GB reads=3843 | adaptation window 600 ticks, eval window 900
+   done in 54s
+   Ours-zeroshot          time     133.1  lat     70.2ms  mig     33.6GB  hot 0.45
+   Ours                   time     161.6  lat     99.9ms  mig     42.1GB  hot 0.32
+   PredGreedy             time     169.3  lat    153.9ms  mig     22.1GB  hot 0.30
+   FreqTier-Gated         time     171.0  lat    148.3ms  mig     26.4GB  hot 0.35
+   FreqTier               time     282.6  lat     86.0ms  mig    177.0GB  hot 0.60
+   LRU                    time     414.0  lat     74.1ms  mig    515.9GB  hot 0.50
+   Static                 time     261.0  lat    274.3ms  mig      0.0GB  hot 0.26
+   Oracle                 time     309.3  lat     21.0ms  mig    196.4GB  hot 0.85
+[shift5017] T=1500 units=172 total=21.27GB reads=3551 | adaptation window 600 ticks, eval window 900
+   done in 58s
+   Ours-zeroshot          time     171.6  lat     72.5ms  mig     46.9GB  hot 0.60
+   Ours                   time     209.5  lat     86.3ms  mig     65.5GB  hot 0.34
+   PredGreedy             time     171.1  lat    115.8ms  mig     36.8GB  hot 0.54
+   FreqTier-Gated         time     171.1  lat    124.3ms  mig     29.9GB  hot 0.56
+   FreqTier               time     232.1  lat     85.0ms  mig    113.2GB  hot 0.69
+   LRU                    time     150.8  lat     32.7ms  mig    178.1GB  hot 0.72
+   Static                 time     280.6  lat    258.9ms  mig      0.0GB  hot 0.27
+   Oracle                 time     202.9  lat     13.4ms  mig    109.3GB  hot 0.98
+[shift5018] T=1500 units=204 total=13.02GB reads=4228 | adaptation window 600 ticks, eval window 900
+   done in 60s
+   Ours-zeroshot          time     101.4  lat     67.6ms  mig     18.0GB  hot 0.50
+   Ours                   time      96.4  lat     66.1ms  mig     14.8GB  hot 0.52
+   PredGreedy             time     116.6  lat    107.3ms  mig     10.0GB  hot 0.31
+   FreqTier-Gated         time     106.2  lat     93.9ms  mig     10.9GB  hot 0.37
+   FreqTier               time     213.0  lat     52.8ms  mig    138.5GB  hot 0.48
+   LRU                    time     296.8  lat     54.5ms  mig    364.5GB  hot 0.40
+   Static                 time     165.2  lat    177.6ms  mig      0.0GB  hot 0.12
+   Oracle                 time     233.7  lat     12.9ms  mig    142.8GB  hot 0.79
+[shift5019] T=1500 units=216 total=22.27GB reads=2952 | adaptation window 600 ticks, eval window 900
+   done in 53s
+   Ours-zeroshot          time     178.0  lat     75.7ms  mig     60.1GB  hot 0.45
+   Ours                   time     188.3  lat     89.4ms  mig     58.5GB  hot 0.19
+   PredGreedy             time     164.0  lat    141.1ms  mig     21.5GB  hot 0.23
+   FreqTier-Gated         time     157.1  lat    123.4ms  mig     28.0GB  hot 0.32
+   FreqTier               time     260.3  lat     72.3ms  mig    167.1GB  hot 0.54
+   LRU                    time     230.7  lat     46.1ms  mig    255.3GB  hot 0.51
+   Static                 time     174.4  lat    148.5ms  mig      0.0GB  hot 0.69
+   Oracle                 time     280.9  lat     12.2ms  mig    155.6GB  hot 0.97
+saved

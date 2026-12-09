@@ -1,0 +1,48 @@
+{
+ "python": "3.14.4",
+ "numpy": "2.4.4",
+ "xgboost": "3.4.1",
+ "sklearn": "1.8.0",
+ "pandas": "3.0.2",
+ "sim_config": {
+  "epoch_ticks": 25,
+  "compute_time": 0.05,
+  "n_workers": 2,
+  "batch_size": 128,
+  "migration_interference": 0.15,
+  "ingest_interference": 0.15,
+  "ckpt_sync": true,
+  "hot_frac": 0.2,
+  "warm_frac": 0.3,
+  "hot_read_lat": 8e-05,
+  "hot_read_bw": 3145728000,
+  "hot_write_bw": 2097152000,
+  "warm_read_lat": 0.0002,
+  "warm_read_bw": 524288000,
+  "warm_write_bw": 471859200,
+  "cold_read_lat": 0.02,
+  "cold_read_bw": 125829120,
+  "cold_write_bw": 104857600,
+  "price_hot": 0.6,
+  "price_warm": 0.15,
+  "price_cold": 0.0
+ },
+ "policy_config": {
+  "hysteresis_margin": 0.05,
+  "min_dwell_epochs": 2,
+  "use_classifier": true,
+  "use_predictor": true,
+  "use_hysteresis": true,
+  "evict_ratio": 1.5,
+  "price_scale": 1.0,
+  "gamma": 0.6,
+  "alpha": 0.15
+ },
+ "seeds": {
+  "model_train": "2000-2059",
+  "rl_train": "1000-1099",
+  "heldout_eval": "3000-3029",
+  "demo": "0-9"
+ },
+ "runtime_s": 192.1749782562256
+}

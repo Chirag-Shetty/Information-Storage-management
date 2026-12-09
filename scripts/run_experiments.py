@@ -6,6 +6,7 @@ import xgboost, sklearn
 from g13.config import SimConfig, PolicyConfig, GB, TIER_NAMES
 from g13.models import WorkloadModels
 from g13.policies import *
+from g13.workload_shift import shifted_scenario
 from g13.rl import QAgent
 from g13.runner import LockstepRunner
 from g13.workload import demo_scenario, random_scenario
@@ -27,27 +28,48 @@ def load_agent(v, s):
     return QAgent.load(p) if os.path.exists(p) else None
 
 
-AGENTS = {("full", 0): load_agent("full", 0), ("full", 1): load_agent("full", 1), ("full", 2): load_agent("full", 2),
-          ("no_classifier", 0): load_agent("no_classifier", 0), ("no_predictor", 0): load_agent("no_predictor", 0),
-          ("no_hysteresis", 0): load_agent("no_hysteresis", 0)}
-AGENTS = {k: v for k, v in AGENTS.items() if v is not None}
+AGENTS = {}
+for v, ss in (("full", range(5)), ("no_classifier", range(2)), ("no_predictor", range(2)), ("no_hysteresis", range(2))):
+    for sd in ss:
+        ag = load_agent(v, sd)
+        if ag is not None:
+            AGENTS[(v, sd)] = ag
 MAIN = "Ours"
 
 
 def make_policies(include_ablation=True, include_oracle=True, seeds_extra=True):
     P = [ContextAwarePolicy(models, AGENTS[("full", 0)], VAR["full"], name=MAIN)]
     if seeds_extra:
-        for s in (1, 2):
+        for s in range(1, 5):
             if ("full", s) in AGENTS:
                 P.append(ContextAwarePolicy(models, AGENTS[("full", s)], VAR["full"], name=f"Ours-seed{s}"))
     if include_ablation:
         for v in ("no_classifier", "no_predictor", "no_hysteresis"):
-            if (v, 0) in AGENTS:
-                P.append(ContextAwarePolicy(models, AGENTS[(v, 0)], VAR[v], name=f"Ours-{v}"))
-    P += [StaticFirstFit(), StaticTypeRule(), CachePolicy("lru"), CachePolicy("lfu"), CachePolicy("fifo"), FreqTiering()]
+            for sd in range(2):
+                if (v, sd) in AGENTS:
+                    P.append(ContextAwarePolicy(models, AGENTS[(v, sd)], VAR[v], name=f"Ours-{v}" + ("" if sd == 0 else f"-s{sd}")))
+    P += [StaticFirstFit(), StaticTypeRule(), CachePolicy("lru"), CachePolicy("lfu"), CachePolicy("fifo"), FreqTiering(),
+          FreqTierGated(), PredGreedy(models)]
     if include_oracle:
         P.append(Oracle())
     return P
+
+
+def add_avg(df):
+    """Seed-averaged rows: Ours-avg (5 RL seeds) and Ours-no_X-avg (2 RL seeds) -- the primary reference in the paired tests."""
+    num = df.select_dtypes("number").columns.difference(["seed"])
+    out = [df]
+    groups = {"Ours-avg": ["Ours"] + [f"Ours-seed{s}" for s in range(1, 5)]}
+    for v in ("no_classifier", "no_predictor", "no_hysteresis"):
+        groups[f"Ours-{v}-avg"] = [f"Ours-{v}", f"Ours-{v}-s1"]
+    for nm, members in groups.items():
+        sub = df[df.policy.isin(members)]
+        if sub.empty:
+            continue
+        g = sub.groupby(["trace", "seed", "tag"], as_index=False)[list(num)].mean()
+        g["policy"] = nm
+        out.append(g)
+    return pd.concat(out, ignore_index=True)
 
 
 def run_set(traces, cfg, tag, **kw):
@@ -58,10 +80,10 @@ def run_set(traces, cfg, tag, **kw):
             s.update(trace=tr.name, seed=tr.seed, tag=tag)
             rows.append(s)
         print(f"  [{tag}] {tr.name} done", flush=True)
-    return pd.DataFrame(rows)
+    return add_avg(pd.DataFrame(rows))
 
 
-def paired_stats(df, metric, ref=MAIN, n_boot=4000, seed=0, lower_better=True):
+def paired_stats(df, metric, ref="Ours-avg", n_boot=4000, seed=0, lower_better=True):
     rng = np.random.default_rng(seed)
     piv = df.pivot(index="seed", columns="policy", values=metric)
     out = []
@@ -138,6 +160,17 @@ for k, v in grid:
 E3 = pd.concat(rows); E3.to_csv("results/tables/E3_sensitivity_raw.csv", index=False)
 piv = E3.groupby(["param", "value", "policy"])[["train_time_s", "load_lat_mean_ms", "migrated_GB"]].mean().round(3)
 piv.to_csv("results/tables/E3_sensitivity.csv"); open("results/tables/E3_sensitivity.md", "w").write(piv.to_markdown())
+
+# ---- E5a: learned-component quality under generator shift (second, structurally different workload generator)
+print("E5a model quality, in-distribution vs shifted generator")
+from g13.models import evaluate_models
+q = {"in_distribution": evaluate_models(models, [random_scenario(3000 + i) for i in range(a.n_heldout)]),
+     "shifted_generator": evaluate_models(models, [shifted_scenario(5000 + i) for i in range(20)])}
+json.dump(q, open("results/tables/E5_model_quality.json", "w"), indent=1)
+for k, v in q.items():
+    print(k, "acc %.3f f1 %.3f maj %.3f | MAE xgb %.3f ewma %.3f last %.3f | AUC xgb %.3f ewma %.3f" % (
+        v["classifier_accuracy"], v["classifier_macro_f1"], v["majority_baseline_accuracy"], v["predictor"]["xgb"]["mae"],
+        v["predictor"]["ewma"]["mae"], v["predictor"]["last_epoch"]["mae"], v["predictor"]["xgb"]["auc_active"], v["predictor"]["ewma"]["auc_active"]))
 
 meta["runtime_s"] = time.time() - t0
 json.dump(meta, open("results/logs/experiment_config.json", "w"), indent=1, default=str)

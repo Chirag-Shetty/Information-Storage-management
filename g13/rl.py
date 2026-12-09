@@ -5,7 +5,7 @@ import numpy as np
 
 from .config import N_CLASSES, N_TIERS
 
-DENS_EDGES = np.array([0.003, 0.015, 0.05, 0.12, 0.35])   # predicted read-bytes / stored-bytes per epoch
+DENS_EDGES = np.array([0.025, 0.12, 0.4, 1.0, 3.0])   # expected read-time saving HOT-vs-COLD, seconds per GB per epoch
 N_DENS = len(DENS_EDGES) + 1
 N_TREND = 3
 N_CLS = N_CLASSES + 1          # + "unknown"

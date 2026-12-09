@@ -1,0 +1,140 @@
+                 policy                    group  n_traces  train_time_s  load_lat_mean_ms  load_lat_p95_ms  migrated_GB  hot_hit_rate  gpu_idle_frac  rank_time  wins_vs_Ours(traces)
+0                  Ours                    vscsi         3         106.7              58.6            220.0         24.0           0.5            0.6        1.0                   NaN
+1        FreqTier-Gated                    vscsi         3         113.3              72.4            253.7         18.0           0.6            0.6        2.0                   1.0
+2            PredGreedy                    vscsi         3         130.3             107.7            253.7         12.2           0.5            0.7        3.0                   0.0
+3              FreqTier                    vscsi         3         162.1              37.2            216.7         87.0           0.8            0.7        4.0                   0.0
+4                Oracle                    vscsi         3         164.6               2.7             14.8         94.2           1.0            0.7        5.0                   0.0
+5                Static                    vscsi         3         166.2             178.3            253.7          0.0           0.2            0.7        6.0                   1.0
+6       Static-TypeRule                    vscsi         3         228.3             253.7            253.7          0.0           0.0            0.8        7.0                   0.0
+7   PredGreedy-zeroshot                    vscsi         3         230.7             244.3            253.7          6.8           0.0            0.8        8.0                   0.0
+8                   LRU                    vscsi         3         231.1               3.2             14.8        298.2           1.0            0.7        9.0                   0.0
+9                  FIFO                    vscsi         3         248.4               3.2             14.9        342.0           1.0            0.7       10.0                   0.0
+10        Ours-zeroshot                    vscsi         3         354.1             168.6            253.7        147.5           0.1            0.9       11.0                   0.0
+11                  LFU                    vscsi         3         370.7               3.4             15.2        658.6           0.9            0.8       12.0                   0.0
+12       FreqTier-Gated                  twitter         3         628.0             693.0            893.3          3.3           0.4            0.9        1.0                   3.0
+13           PredGreedy                  twitter         3         637.6             703.7            907.0          3.2           0.4            0.9        2.0                   3.0
+14                 Ours                  twitter         3         658.1             696.6            963.6         22.0           0.2            0.9        3.0                   NaN
+15               Oracle                  twitter         3         722.6             468.8            610.8        247.3           0.5            0.9        4.0                   0.0
+16             FreqTier                  twitter         3         737.7             625.9            816.4        149.4           0.5            0.9        5.0                   0.0
+17               Static                  twitter         3         898.8             998.6           1168.8          0.0           0.2            0.9        6.0                   0.0
+18        Ours-zeroshot                  twitter         3        1261.6            1244.5           1487.3         99.1           0.2            1.0        7.0                   0.0
+19  PredGreedy-zeroshot                  twitter         3        1746.9            1932.6           2013.0          4.8           0.0            1.0        8.0                   0.0
+20      Static-TypeRule                  twitter         3        1811.7            2013.0           2013.0          0.0           0.0            1.0        9.0                   0.0
+21                  LRU                  twitter         3       11031.4             499.5            613.4      13388.1           0.5            1.0       10.0                   0.0
+22                  LFU                  twitter         3       11248.2             501.4            626.4      13407.1           0.5            1.0       11.0                   0.0
+23                 FIFO                  twitter         3       11347.0             502.9            617.1      14141.5           0.5            1.0       12.0                   0.0
+24               Static      mlpipe-accel(0.01s)         3          26.5               6.7             12.0          0.0           0.3            0.1        1.0                   3.0
+25                  LRU      mlpipe-accel(0.01s)         3          26.8               0.9             11.7          3.0           0.9            0.1        2.0                   3.0
+26                 FIFO      mlpipe-accel(0.01s)         3          26.8               0.9             11.7          3.0           0.9            0.1        3.0                   3.0
+27               Oracle      mlpipe-accel(0.01s)         3          27.7               0.2              0.3          1.7           1.0            0.2        4.0                   3.0
+28                  LFU      mlpipe-accel(0.01s)         3          29.0               1.1             11.7          8.1           0.7            0.2        5.0                   1.0
+29                 Ours      mlpipe-accel(0.01s)         3          29.1               3.3             13.3          1.7           0.5            0.2        6.0                   NaN
+30      Static-TypeRule      mlpipe-accel(0.01s)         3          29.9              12.4             23.6          0.0           0.0            0.2        7.0                   0.0
+31        Ours-zeroshot      mlpipe-accel(0.01s)         3          35.1               7.4             23.1          2.7           0.4            0.3        8.0                   0.0
+32           PredGreedy      mlpipe-accel(0.01s)         3          35.2               7.6             23.1          3.0           0.5            0.3        9.0                   0.0
+33             FreqTier      mlpipe-accel(0.01s)         3          39.1              12.6             23.1          1.9           0.4            0.4       10.0                   0.0
+34       FreqTier-Gated      mlpipe-accel(0.01s)         3          39.8              13.5             23.1          2.6           0.3            0.4       11.0                   0.0
+35  PredGreedy-zeroshot      mlpipe-accel(0.01s)         3          39.9              13.6             23.1          2.1           0.3            0.4       12.0                   0.0
+36      Static-TypeRule       mlpipe-cpu(0.088s)         3         206.8              12.4             23.6          0.0           0.0            0.0        1.0                   3.0
+37               Static       mlpipe-cpu(0.088s)         3         207.0               6.7             12.0          0.0           0.3            0.0        2.0                   3.0
+38                  LRU       mlpipe-cpu(0.088s)         3         209.6               0.9             11.7          3.0           0.9            0.0        3.0                   3.0
+39                 FIFO       mlpipe-cpu(0.088s)         3         209.6               0.9             11.7          3.0           0.9            0.0        4.0                   3.0
+40                 Ours       mlpipe-cpu(0.088s)         3         210.6               3.3             13.3          1.7           0.5            0.0        5.0                   NaN
+41               Oracle       mlpipe-cpu(0.088s)         3         211.0               0.2              0.3          1.7           1.0            0.0        6.0                   0.0
+42             FreqTier       mlpipe-cpu(0.088s)         3         211.3              12.6             23.1          1.9           0.4            0.0        7.0                   0.0
+43  PredGreedy-zeroshot       mlpipe-cpu(0.088s)         3         211.4              13.6             23.1          2.1           0.3            0.0        8.0                   0.0
+44       FreqTier-Gated       mlpipe-cpu(0.088s)         3         211.5              13.5             23.1          2.6           0.3            0.0        9.0                   0.0
+45                  LFU       mlpipe-cpu(0.088s)         3         211.8               1.1             11.7          8.1           0.7            0.0       10.0                   0.0
+46           PredGreedy       mlpipe-cpu(0.088s)         3         212.7               7.6             23.1          3.0           0.5            0.0       11.0                   0.0
+47        Ours-zeroshot       mlpipe-cpu(0.088s)         3         213.0               7.4             23.1          2.7           0.4            0.0       12.0                   0.0
+48                  LRU  mlpipe-x49-accel(0.01s)         3         128.4              11.2             89.7        143.8           0.9            0.8        1.0                   3.0
+49                 FIFO  mlpipe-x49-accel(0.01s)         3         129.5              11.2             89.7        144.1           0.9            0.8        2.0                   3.0
+50               Oracle  mlpipe-x49-accel(0.01s)         3         144.0               5.3              9.3         85.1           1.0            0.8        3.0                   3.0
+51               Static  mlpipe-x49-accel(0.01s)         3         149.6              63.6            108.1          0.0           0.3            0.8        4.0                   3.0
+52                 Ours  mlpipe-x49-accel(0.01s)         3         241.3              37.1            130.8        135.8           0.6            0.9        5.0                   NaN
+53      Static-TypeRule  mlpipe-x49-accel(0.01s)         3         242.9             103.4            191.6          0.0           0.0            0.9        6.0                   1.0
+54                  LFU  mlpipe-x49-accel(0.01s)         3         250.8              17.0             89.7        406.5           0.7            0.9        7.0                   1.0
+55           PredGreedy  mlpipe-x49-accel(0.01s)         3         294.9              87.3            173.1         61.1           0.4            0.9        8.0                   0.0
+56        Ours-zeroshot  mlpipe-x49-accel(0.01s)         3         347.3              85.8            173.1        114.6           0.3            0.9        9.0                   0.0
+57             FreqTier  mlpipe-x49-accel(0.01s)         3         356.0              95.3            173.1         90.3           0.4            0.9       10.0                   0.0
+58  PredGreedy-zeroshot  mlpipe-x49-accel(0.01s)         3         400.7             115.4            173.1        105.6           0.2            0.9       11.0                   0.0
+59       FreqTier-Gated  mlpipe-x49-accel(0.01s)         3         415.5             116.2            173.1        127.6           0.2            0.9       12.0                   0.0
+60  PredGreedy-zeroshot                    shift        20         125.4             108.0            280.8         15.4           0.3            0.6        1.0                  17.0
+61       FreqTier-Gated                    shift        20         134.1             112.6            286.8         19.3           0.4            0.6        2.0                  16.0
+62           PredGreedy                    shift        20         141.7             122.2            304.1         19.8           0.3            0.7        3.0                  13.0
+63      Static-TypeRule                    shift        20         144.4             155.9            350.9          0.0           0.0            0.6        4.0                  14.0
+64        Ours-zeroshot                    shift        20         146.6              77.2            206.8         40.2           0.4            0.7        5.0                  15.0
+65                 Ours                    shift        20         159.0              81.7            210.3         47.9           0.3            0.7        6.0                   NaN
+66               Static                    shift        20         168.5             165.1            925.6          0.0           0.3            0.7        7.0                  11.0
+67             FreqTier                    shift        20         224.8              67.6            213.3        134.7           0.6            0.8        8.0                   2.0
+68               Oracle                    shift        20         232.8              14.7             53.4        134.9           0.9            0.8        9.0                   3.0
+69                  LRU                    shift        20         252.3              51.4            172.2        293.6           0.5            0.8       10.0                   4.0
+70                 FIFO                    shift        20         262.2              54.4            181.1        310.7           0.5            0.8       11.0                   3.0
+71                  LFU                    shift        20         291.8              65.4            208.8        304.4           0.5            0.8       12.0                   1.0
+                      group             baseline  mean_diff_s_per_epoch(baseline-Ours)  ci95_lo  ci95_hi  share_epochs_ours_faster  rel_job_time_%
+0                     vscsi       FreqTier-Gated                                  0.18    -0.20     0.52                      0.55            5.84
+1                     vscsi           PredGreedy                                  0.66     0.26     1.13                      0.58           18.10
+2                     vscsi             FreqTier                                  1.54     1.04     2.00                      0.76           34.16
+3                     vscsi               Oracle                                  1.61     0.70     2.64                      0.69           35.16
+4                     vscsi               Static                                  1.65     0.82     2.51                      0.70           35.78
+5                     vscsi      Static-TypeRule                                  3.38     2.88     3.85                      0.94           53.26
+6                     vscsi  PredGreedy-zeroshot                                  3.45     2.94     3.93                      0.95           53.75
+7                     vscsi                  LRU                                  3.45     0.56     8.00                      0.58           53.82
+8                     vscsi                 FIFO                                  3.94     0.97     8.98                      0.66           57.04
+9                     vscsi        Ours-zeroshot                                  6.87     6.04     7.70                      0.97           69.86
+10                    vscsi                  LFU                                  7.33     2.73    13.11                      0.63           71.21
+11                  twitter       FreqTier-Gated                                 -0.83    -1.70    -0.08                      0.39           -4.78
+12                  twitter           PredGreedy                                 -0.57    -1.44     0.17                      0.54           -3.21
+13                  twitter               Oracle                                  1.79     0.73     2.74                      0.81            8.93
+14                  twitter             FreqTier                                  2.21     1.49     2.83                      0.90           10.79
+15                  twitter               Static                                  6.69     4.98     8.07                      0.94           26.78
+16                  twitter        Ours-zeroshot                                 16.76    16.00    17.44                      1.00           47.84
+17                  twitter  PredGreedy-zeroshot                                 30.24    26.80    32.84                      0.97           62.33
+18                  twitter      Static-TypeRule                                 32.05    30.46    33.37                      1.00           63.68
+19                  twitter                  LRU                                288.15   285.09   291.04                      1.00           94.03
+20                  twitter                  LFU                                294.17   291.36   296.61                      1.00           94.15
+21                  twitter                 FIFO                                296.91   293.90   299.77                      1.00           94.20
+22      mlpipe-accel(0.01s)               Static                                 -0.03    -0.04    -0.02                      0.33          -10.08
+23      mlpipe-accel(0.01s)                  LRU                                 -0.02    -0.03    -0.02                      0.38           -8.75
+24      mlpipe-accel(0.01s)                 FIFO                                 -0.02    -0.04    -0.02                      0.38           -8.62
+25      mlpipe-accel(0.01s)               Oracle                                 -0.02    -0.03    -0.00                      0.53           -5.10
+26      mlpipe-accel(0.01s)                  LFU                                 -0.00    -0.01     0.01                      0.59           -0.43
+27      mlpipe-accel(0.01s)      Static-TypeRule                                  0.01    -0.01     0.02                      0.70            2.47
+28      mlpipe-accel(0.01s)        Ours-zeroshot                                  0.06     0.04     0.09                      0.65           16.91
+29      mlpipe-accel(0.01s)           PredGreedy                                  0.06     0.05     0.08                      0.82           17.26
+30      mlpipe-accel(0.01s)             FreqTier                                  0.11     0.09     0.13                      0.83           25.51
+31      mlpipe-accel(0.01s)       FreqTier-Gated                                  0.11     0.09     0.13                      0.87           26.72
+32      mlpipe-accel(0.01s)  PredGreedy-zeroshot                                  0.11     0.09     0.14                      0.85           26.88
+33       mlpipe-cpu(0.088s)      Static-TypeRule                                 -0.04    -0.05    -0.03                      0.00           -1.83
+34       mlpipe-cpu(0.088s)               Static                                 -0.04    -0.05    -0.03                      0.01           -1.74
+35       mlpipe-cpu(0.088s)                  LRU                                 -0.01    -0.02    -0.00                      0.46           -0.46
+36       mlpipe-cpu(0.088s)                 FIFO                                 -0.01    -0.02    -0.00                      0.47           -0.45
+37       mlpipe-cpu(0.088s)               Oracle                                  0.00    -0.00     0.01                      0.67            0.21
+38       mlpipe-cpu(0.088s)             FreqTier                                  0.01    -0.00     0.02                      0.66            0.33
+39       mlpipe-cpu(0.088s)  PredGreedy-zeroshot                                  0.01    -0.00     0.02                      0.67            0.38
+40       mlpipe-cpu(0.088s)       FreqTier-Gated                                  0.01     0.00     0.02                      0.68            0.42
+41       mlpipe-cpu(0.088s)                  LFU                                  0.01     0.01     0.02                      0.67            0.58
+42       mlpipe-cpu(0.088s)           PredGreedy                                  0.02     0.01     0.03                      0.76            0.98
+43       mlpipe-cpu(0.088s)        Ours-zeroshot                                  0.03     0.01     0.04                      0.59            1.13
+44  mlpipe-x49-accel(0.01s)                  LRU                                 -1.20    -1.42    -0.97                      0.20          -87.90
+45  mlpipe-x49-accel(0.01s)                 FIFO                                 -1.19    -1.42    -0.96                      0.21          -86.41
+46  mlpipe-x49-accel(0.01s)               Oracle                                 -1.04    -1.29    -0.79                      0.28          -67.65
+47  mlpipe-x49-accel(0.01s)               Static                                 -0.98    -1.24    -0.75                      0.25          -61.37
+48  mlpipe-x49-accel(0.01s)      Static-TypeRule                                  0.02    -0.29     0.31                      0.56            0.64
+49  mlpipe-x49-accel(0.01s)                  LFU                                  0.10    -0.25     0.45                      0.49            3.78
+50  mlpipe-x49-accel(0.01s)           PredGreedy                                  0.57     0.25     0.88                      0.66           18.17
+51  mlpipe-x49-accel(0.01s)        Ours-zeroshot                                  1.13     0.62     1.63                      0.67           30.51
+52  mlpipe-x49-accel(0.01s)             FreqTier                                  1.22     0.90     1.54                      0.74           32.22
+53  mlpipe-x49-accel(0.01s)  PredGreedy-zeroshot                                  1.70     1.33     2.06                      0.80           39.78
+54  mlpipe-x49-accel(0.01s)       FreqTier-Gated                                  1.85     1.51     2.18                      0.83           41.92
+55                    shift  PredGreedy-zeroshot                                 -0.93    -1.20    -0.67                      0.45          -26.84
+56                    shift       FreqTier-Gated                                 -0.69    -0.97    -0.40                      0.49          -18.56
+57                    shift           PredGreedy                                 -0.48    -0.75    -0.21                      0.55          -12.25
+58                    shift      Static-TypeRule                                 -0.41    -0.78    -0.04                      0.54          -10.14
+59                    shift        Ours-zeroshot                                 -0.34    -0.62    -0.07                      0.43           -8.46
+60                    shift               Static                                  0.26    -0.07     0.59                      0.48            5.60
+61                    shift             FreqTier                                  1.83     1.44     2.19                      0.78           29.27
+62                    shift               Oracle                                  2.05     1.60     2.51                      0.78           31.70
+63                    shift                  LRU                                  2.59     1.98     3.20                      0.74           36.96
+64                    shift                 FIFO                                  2.87     2.24     3.47                      0.75           39.34
+65                    shift                  LFU                                  3.69     3.04     4.38                      0.80           45.50

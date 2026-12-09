@@ -8,8 +8,8 @@
 "dataset": "imgnet_train",
 "shard": 0,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[0] COLD->WARM: behaviour=sequential (100%), predicted 1.83 reads/epoch, density 0.229, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[0] COLD->HOT: behaviour=sequential (100%), predicted 1.83 reads/epoch, density 2.167, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
 "epoch": 0,
@@ -20,8 +20,8 @@
 "dataset": "imgnet_train",
 "shard": 1,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[1] COLD->WARM: behaviour=sequential (100%), predicted 2.49 reads/epoch, density 0.312, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[1] COLD->HOT: behaviour=sequential (100%), predicted 2.49 reads/epoch, density 2.951, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
 "epoch": 0,
@@ -32,20 +32,20 @@
 "dataset": "imgnet_train",
 "shard": 2,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[2] COLD->WARM: behaviour=sequential (100%), predicted 2.39 reads/epoch, density 0.298, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[2] COLD->HOT: behaviour=sequential (100%), predicted 2.39 reads/epoch, density 2.826, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
 "epoch": 0,
 "policy": "Ours",
 "kind": "move",
 "tick": 24,
-"uid": 60,
-"dataset": "events_json",
+"uid": 36,
+"dataset": "speech_audio",
 "shard": 0,
-"src": 1,
-"dst": 2,
-"text": "events_json[0] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 3"
+"src": 0,
+"dst": 1,
+"text": "speech_audio[0] HOT->WARM: behaviour=infrequent (50%), predicted 0.30 reads/epoch, density 0.063, trend rising; Q[H/W/C]=[-0.06,-0.06,-0.16]; evicted to admit higher-value unit 3"
 },
 {
 "epoch": 0,
@@ -56,104 +56,20 @@
 "dataset": "imgnet_train",
 "shard": 3,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[3] COLD->WARM: behaviour=sequential (100%), predicted 2.22 reads/epoch, density 0.278, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[3] COLD->HOT: behaviour=sequential (100%), predicted 2.22 reads/epoch, density 2.628, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
 "epoch": 0,
 "policy": "Ours",
 "kind": "move",
 "tick": 24,
-"uid": 61,
-"dataset": "events_json",
+"uid": 37,
+"dataset": "speech_audio",
 "shard": 1,
-"src": 1,
-"dst": 2,
-"text": "events_json[1] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 62,
-"dataset": "events_json",
-"shard": 2,
-"src": 1,
-"dst": 2,
-"text": "events_json[2] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 63,
-"dataset": "events_json",
-"shard": 3,
-"src": 1,
-"dst": 2,
-"text": "events_json[3] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 64,
-"dataset": "events_json",
-"shard": 4,
-"src": 1,
-"dst": 2,
-"text": "events_json[4] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 65,
-"dataset": "events_json",
-"shard": 5,
-"src": 1,
-"dst": 2,
-"text": "events_json[5] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 66,
-"dataset": "events_json",
-"shard": 6,
-"src": 1,
-"dst": 2,
-"text": "events_json[6] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 67,
-"dataset": "events_json",
-"shard": 7,
-"src": 1,
-"dst": 2,
-"text": "events_json[7] WARM->COLD: behaviour=infrequent (44%), predicted 0.20 reads/epoch, density 0.000, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 51,
-"dataset": "sensor_ts",
-"shard": 9,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[9] WARM->COLD: behaviour=repeated (97%), predicted 0.15 reads/epoch, density 0.012, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
+"src": 0,
+"dst": 1,
+"text": "speech_audio[1] HOT->WARM: behaviour=infrequent (50%), predicted 0.30 reads/epoch, density 0.063, trend rising; Q[H/W/C]=[-0.06,-0.06,-0.16]; evicted to admit higher-value unit 4"
 },
 {
 "epoch": 0,
@@ -164,68 +80,32 @@
 "dataset": "imgnet_train",
 "shard": 4,
 "src": 2,
+"dst": 0,
+"text": "imgnet_train[4] COLD->HOT: behaviour=sequential (100%), predicted 2.03 reads/epoch, density 2.403, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
+},
+{
+"epoch": 0,
+"policy": "Ours",
+"kind": "move",
+"tick": 24,
+"uid": 38,
+"dataset": "speech_audio",
+"shard": 2,
+"src": 0,
 "dst": 1,
-"text": "imgnet_train[4] COLD->WARM: behaviour=sequential (100%), predicted 2.03 reads/epoch, density 0.254, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"text": "speech_audio[2] HOT->WARM: behaviour=infrequent (50%), predicted 0.30 reads/epoch, density 0.063, trend rising; Q[H/W/C]=[-0.06,-0.06,-0.16]; evicted to admit higher-value unit 5"
 },
 {
 "epoch": 0,
 "policy": "Ours",
 "kind": "move",
 "tick": 24,
-"uid": 50,
-"dataset": "sensor_ts",
-"shard": 8,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[8] WARM->COLD: behaviour=repeated (97%), predicted 0.15 reads/epoch, density 0.012, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 49,
-"dataset": "sensor_ts",
-"shard": 7,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[7] WARM->COLD: behaviour=repeated (97%), predicted 0.15 reads/epoch, density 0.013, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 42,
-"dataset": "sensor_ts",
-"shard": 0,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[0] WARM->COLD: behaviour=repeated (97%), predicted 0.15 reads/epoch, density 0.013, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 46,
-"dataset": "sensor_ts",
-"shard": 4,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[4] WARM->COLD: behaviour=repeated (97%), predicted 0.15 reads/epoch, density 0.013, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 45,
-"dataset": "sensor_ts",
+"uid": 39,
+"dataset": "speech_audio",
 "shard": 3,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[3] WARM->COLD: behaviour=repeated (97%), predicted 0.16 reads/epoch, density 0.013, trend rising; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
+"src": 0,
+"dst": 1,
+"text": "speech_audio[3] HOT->WARM: behaviour=infrequent (50%), predicted 0.30 reads/epoch, density 0.063, trend rising; Q[H/W/C]=[-0.06,-0.06,-0.16]; evicted to admit higher-value unit 5"
 },
 {
 "epoch": 0,
@@ -236,56 +116,20 @@
 "dataset": "imgnet_train",
 "shard": 5,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[5] COLD->WARM: behaviour=sequential (100%), predicted 1.86 reads/epoch, density 0.233, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[5] COLD->HOT: behaviour=sequential (100%), predicted 1.86 reads/epoch, density 2.205, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
 "epoch": 0,
 "policy": "Ours",
 "kind": "move",
 "tick": 24,
-"uid": 33,
-"dataset": "chat_text",
-"shard": 7,
-"src": 1,
-"dst": 2,
-"text": "chat_text[7] WARM->COLD: behaviour=repeated (100%), predicted 0.14 reads/epoch, density 0.018, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 34,
-"dataset": "chat_text",
-"shard": 8,
-"src": 1,
-"dst": 2,
-"text": "chat_text[8] WARM->COLD: behaviour=repeated (100%), predicted 0.14 reads/epoch, density 0.018, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 30,
-"dataset": "chat_text",
+"uid": 40,
+"dataset": "speech_audio",
 "shard": 4,
-"src": 1,
-"dst": 2,
-"text": "chat_text[4] WARM->COLD: behaviour=repeated (100%), predicted 0.14 reads/epoch, density 0.018, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 31,
-"dataset": "chat_text",
-"shard": 5,
-"src": 1,
-"dst": 2,
-"text": "chat_text[5] WARM->COLD: behaviour=repeated (100%), predicted 0.14 reads/epoch, density 0.018, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
+"src": 0,
+"dst": 1,
+"text": "speech_audio[4] HOT->WARM: behaviour=infrequent (50%), predicted 0.30 reads/epoch, density 0.063, trend rising; Q[H/W/C]=[-0.06,-0.06,-0.16]; evicted to admit higher-value unit 6"
 },
 {
 "epoch": 0,
@@ -296,56 +140,20 @@
 "dataset": "imgnet_train",
 "shard": 6,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[6] COLD->WARM: behaviour=sequential (100%), predicted 1.73 reads/epoch, density 0.216, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[6] COLD->HOT: behaviour=sequential (100%), predicted 1.73 reads/epoch, density 2.046, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
 "epoch": 0,
 "policy": "Ours",
 "kind": "move",
 "tick": 24,
-"uid": 28,
-"dataset": "chat_text",
-"shard": 2,
-"src": 1,
+"uid": 41,
+"dataset": "speech_audio",
+"shard": 5,
+"src": 0,
 "dst": 2,
-"text": "chat_text[2] WARM->COLD: behaviour=repeated (100%), predicted 0.15 reads/epoch, density 0.018, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 7"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 29,
-"dataset": "chat_text",
-"shard": 3,
-"src": 1,
-"dst": 2,
-"text": "chat_text[3] WARM->COLD: behaviour=repeated (100%), predicted 0.15 reads/epoch, density 0.018, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 7"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 27,
-"dataset": "chat_text",
-"shard": 1,
-"src": 1,
-"dst": 2,
-"text": "chat_text[1] WARM->COLD: behaviour=repeated (100%), predicted 0.15 reads/epoch, density 0.019, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 7"
-},
-{
-"epoch": 0,
-"policy": "Ours",
-"kind": "move",
-"tick": 24,
-"uid": 26,
-"dataset": "chat_text",
-"shard": 0,
-"src": 1,
-"dst": 2,
-"text": "chat_text[0] WARM->COLD: behaviour=repeated (100%), predicted 0.15 reads/epoch, density 0.019, trend rising; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 7"
+"text": "speech_audio[5] HOT->COLD: behaviour=infrequent (50%), predicted 0.30 reads/epoch, density 0.063, trend rising; Q[H/W/C]=[-0.06,-0.06,-0.16]; evicted to admit higher-value unit 7"
 },
 {
 "epoch": 0,
@@ -356,80 +164,164 @@
 "dataset": "imgnet_train",
 "shard": 7,
 "src": 2,
-"dst": 1,
-"text": "imgnet_train[7] COLD->WARM: behaviour=sequential (100%), predicted 1.56 reads/epoch, density 0.195, trend rising; Q[H/W/C]=[-0.36,-0.28,-0.57]; policy promotion"
+"dst": 0,
+"text": "imgnet_train[7] COLD->HOT: behaviour=sequential (100%), predicted 1.56 reads/epoch, density 1.845, trend rising; Q[H/W/C]=[-0.32,-0.35,-0.61]; policy promotion"
 },
 {
-"epoch": 19,
+"epoch": 8,
 "policy": "Ours",
 "kind": "move",
-"tick": 499,
+"tick": 224,
 "uid": 6,
 "dataset": "imgnet_train",
 "shard": 6,
-"src": 1,
+"src": 0,
 "dst": 2,
-"text": "imgnet_train[6] WARM->COLD: behaviour=bursty (41%), predicted 0.00 reads/epoch, density 0.000, trend falling; Q[H/W/C]=[-0.06,-0.05,-0.13]; evicted to admit higher-value unit 8"
+"text": "imgnet_train[6] HOT->COLD: behaviour=sequential (100%), predicted 1.04 reads/epoch, density 1.233, trend steady; Q[H/W/C]=[-0.19,-0.18,-0.42]; evicted to admit higher-value unit 75"
 },
 {
-"epoch": 19,
+"epoch": 8,
 "policy": "Ours",
 "kind": "move",
-"tick": 499,
+"tick": 224,
+"uid": 5,
+"dataset": "imgnet_train",
+"shard": 5,
+"src": 0,
+"dst": 2,
+"text": "imgnet_train[5] HOT->COLD: behaviour=sequential (100%), predicted 1.13 reads/epoch, density 1.334, trend steady; Q[H/W/C]=[-0.19,-0.18,-0.42]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 8,
+"policy": "Ours",
+"kind": "move",
+"tick": 224,
+"uid": 75,
+"dataset": "checkpoints",
+"shard": 0,
+"src": 2,
+"dst": 0,
+"text": "checkpoints[0] COLD->HOT: behaviour=repeated (99%), predicted 3.62 reads/epoch, density 29.939, trend rising; Q[H/W/C]=[-1.16,-2.72,-13.51]; policy promotion"
+},
+{
+"epoch": 10,
+"policy": "Ours",
+"kind": "move",
+"tick": 274,
+"uid": 37,
+"dataset": "speech_audio",
+"shard": 1,
+"src": 1,
+"dst": 2,
+"text": "speech_audio[1] WARM->COLD: behaviour=infrequent (83%), predicted 0.08 reads/epoch, density 0.105, trend steady; Q[H/W/C]=[-0.06,-0.04,-0.16]; evicted to admit higher-value unit 5"
+},
+{
+"epoch": 10,
+"policy": "Ours",
+"kind": "move",
+"tick": 274,
+"uid": 36,
+"dataset": "speech_audio",
+"shard": 0,
+"src": 1,
+"dst": 2,
+"text": "speech_audio[0] WARM->COLD: behaviour=infrequent (83%), predicted 0.09 reads/epoch, density 0.107, trend rising; Q[H/W/C]=[0.00,-0.03,-0.19]; evicted to admit higher-value unit 5"
+},
+{
+"epoch": 10,
+"policy": "Ours",
+"kind": "move",
+"tick": 274,
+"uid": 5,
+"dataset": "imgnet_train",
+"shard": 5,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[5] COLD->WARM: behaviour=sequential (100%), predicted 1.71 reads/epoch, density 2.020, trend steady; Q[H/W/C]=[-0.32,-0.28,-0.37]; policy promotion"
+},
+{
+"epoch": 10,
+"policy": "Ours",
+"kind": "move",
+"tick": 274,
+"uid": 38,
+"dataset": "speech_audio",
+"shard": 2,
+"src": 1,
+"dst": 2,
+"text": "speech_audio[2] WARM->COLD: behaviour=infrequent (83%), predicted 0.09 reads/epoch, density 0.113, trend rising; Q[H/W/C]=[0.00,-0.03,-0.19]; evicted to admit higher-value unit 6"
+},
+{
+"epoch": 10,
+"policy": "Ours",
+"kind": "move",
+"tick": 274,
+"uid": 6,
+"dataset": "imgnet_train",
+"shard": 6,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[6] COLD->WARM: behaviour=sequential (100%), predicted 1.63 reads/epoch, density 1.924, trend steady; Q[H/W/C]=[-0.32,-0.28,-0.37]; policy promotion"
+},
+{
+"epoch": 18,
+"policy": "Ours",
+"kind": "move",
+"tick": 474,
+"uid": 75,
+"dataset": "checkpoints",
+"shard": 0,
+"src": 0,
+"dst": 2,
+"text": "checkpoints[0] HOT->COLD: behaviour=repeated (99%), predicted 0.05 reads/epoch, density 0.437, trend falling; Q[H/W/C]=[-0.34,-0.46,-0.57]; evicted to admit higher-value unit 76"
+},
+{
+"epoch": 18,
+"policy": "Ours",
+"kind": "move",
+"tick": 474,
+"uid": 76,
+"dataset": "checkpoints",
+"shard": 1,
+"src": 2,
+"dst": 0,
+"text": "checkpoints[1] COLD->HOT: behaviour=repeated (99%), predicted 2.70 reads/epoch, density 22.352, trend rising; Q[H/W/C]=[-1.16,-2.72,-13.51]; policy promotion"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 7,
+"dataset": "imgnet_train",
+"shard": 7,
+"src": 0,
+"dst": 2,
+"text": "imgnet_train[7] HOT->COLD: behaviour=infrequent (41%), predicted 0.10 reads/epoch, density 0.124, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 8"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
 "uid": 8,
 "dataset": "imgnet_val",
 "shard": 0,
 "src": 2,
-"dst": 1,
-"text": "imgnet_val[0] COLD->WARM: behaviour=random (60%), predicted 0.61 reads/epoch, density 0.076, trend rising; Q[H/W/C]=[-0.26,-0.14,-0.31]; policy promotion"
+"dst": 0,
+"text": "imgnet_val[0] COLD->HOT: behaviour=sequential (99%), predicted 3.34 reads/epoch, density 3.956, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.37]; policy promotion"
 },
 {
-"epoch": 19,
+"epoch": 20,
 "policy": "Ours",
 "kind": "move",
-"tick": 499,
-"uid": 7,
+"tick": 524,
+"uid": 3,
 "dataset": "imgnet_train",
-"shard": 7,
-"src": 1,
-"dst": 2,
-"text": "imgnet_train[7] WARM->COLD: behaviour=bursty (41%), predicted 0.00 reads/epoch, density 0.000, trend falling; Q[H/W/C]=[-0.06,-0.05,-0.13]; evicted to admit higher-value unit 11"
-},
-{
-"epoch": 19,
-"policy": "Ours",
-"kind": "move",
-"tick": 499,
-"uid": 11,
-"dataset": "imgnet_val",
 "shard": 3,
-"src": 2,
-"dst": 1,
-"text": "imgnet_val[3] COLD->WARM: behaviour=random (60%), predicted 0.62 reads/epoch, density 0.077, trend rising; Q[H/W/C]=[-0.26,-0.14,-0.31]; policy promotion"
-},
-{
-"epoch": 19,
-"policy": "Ours",
-"kind": "move",
-"tick": 499,
-"uid": 5,
-"dataset": "imgnet_train",
-"shard": 5,
-"src": 1,
+"src": 0,
 "dst": 2,
-"text": "imgnet_train[5] WARM->COLD: behaviour=bursty (41%), predicted 0.02 reads/epoch, density 0.003, trend falling; Q[H/W/C]=[-0.06,-0.05,-0.13]; evicted to admit higher-value unit 13"
-},
-{
-"epoch": 19,
-"policy": "Ours",
-"kind": "move",
-"tick": 499,
-"uid": 13,
-"dataset": "imgnet_val",
-"shard": 5,
-"src": 2,
-"dst": 1,
-"text": "imgnet_val[5] COLD->WARM: behaviour=random (60%), predicted 0.61 reads/epoch, density 0.076, trend rising; Q[H/W/C]=[-0.26,-0.14,-0.31]; policy promotion"
+"text": "imgnet_train[3] HOT->COLD: behaviour=infrequent (41%), predicted 0.11 reads/epoch, density 0.126, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 9"
 },
 {
 "epoch": 20,
@@ -441,7 +333,19 @@
 "shard": 1,
 "src": 2,
 "dst": 0,
-"text": "imgnet_val[1] COLD->HOT: behaviour=sequential (99%), predicted 3.16 reads/epoch, density 0.395, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.52]; policy promotion"
+"text": "imgnet_val[1] COLD->HOT: behaviour=sequential (99%), predicted 3.16 reads/epoch, density 3.735, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.37]; policy promotion"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 4,
+"dataset": "imgnet_train",
+"shard": 4,
+"src": 0,
+"dst": 2,
+"text": "imgnet_train[4] HOT->COLD: behaviour=infrequent (41%), predicted 0.11 reads/epoch, density 0.126, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 10"
 },
 {
 "epoch": 20,
@@ -453,7 +357,43 @@
 "shard": 2,
 "src": 2,
 "dst": 0,
-"text": "imgnet_val[2] COLD->HOT: behaviour=sequential (99%), predicted 2.95 reads/epoch, density 0.369, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.52]; policy promotion"
+"text": "imgnet_val[2] COLD->HOT: behaviour=sequential (99%), predicted 2.95 reads/epoch, density 3.489, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.37]; policy promotion"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 2,
+"dataset": "imgnet_train",
+"shard": 2,
+"src": 0,
+"dst": 2,
+"text": "imgnet_train[2] HOT->COLD: behaviour=infrequent (41%), predicted 0.11 reads/epoch, density 0.132, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 11"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 11,
+"dataset": "imgnet_val",
+"shard": 3,
+"src": 2,
+"dst": 0,
+"text": "imgnet_val[3] COLD->HOT: behaviour=sequential (99%), predicted 3.26 reads/epoch, density 3.857, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.37]; policy promotion"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 0,
+"dataset": "imgnet_train",
+"shard": 0,
+"src": 0,
+"dst": 2,
+"text": "imgnet_train[0] HOT->COLD: behaviour=infrequent (41%), predicted 0.11 reads/epoch, density 0.133, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 12"
 },
 {
 "epoch": 20,
@@ -465,7 +405,127 @@
 "shard": 4,
 "src": 2,
 "dst": 0,
-"text": "imgnet_val[4] COLD->HOT: behaviour=sequential (99%), predicted 3.12 reads/epoch, density 0.390, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.52]; policy promotion"
+"text": "imgnet_val[4] COLD->HOT: behaviour=sequential (99%), predicted 3.12 reads/epoch, density 3.690, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.37]; policy promotion"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 1,
+"dataset": "imgnet_train",
+"shard": 1,
+"src": 0,
+"dst": 2,
+"text": "imgnet_train[1] HOT->COLD: behaviour=infrequent (41%), predicted 0.12 reads/epoch, density 0.138, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 13"
+},
+{
+"epoch": 20,
+"policy": "Ours",
+"kind": "move",
+"tick": 524,
+"uid": 13,
+"dataset": "imgnet_val",
+"shard": 5,
+"src": 2,
+"dst": 0,
+"text": "imgnet_val[5] COLD->HOT: behaviour=sequential (99%), predicted 2.89 reads/epoch, density 3.421, trend rising; Q[H/W/C]=[-0.29,-0.32,-0.37]; policy promotion"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 35,
+"dataset": "chat_text",
+"shard": 9,
+"src": 1,
+"dst": 2,
+"text": "chat_text[9] WARM->COLD: behaviour=idle (88%), predicted 0.02 reads/epoch, density 0.029, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 34,
+"dataset": "chat_text",
+"shard": 8,
+"src": 1,
+"dst": 2,
+"text": "chat_text[8] WARM->COLD: behaviour=idle (88%), predicted 0.03 reads/epoch, density 0.043, trend steady; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 33,
+"dataset": "chat_text",
+"shard": 7,
+"src": 1,
+"dst": 2,
+"text": "chat_text[7] WARM->COLD: behaviour=idle (88%), predicted 0.03 reads/epoch, density 0.048, trend steady; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 30,
+"dataset": "chat_text",
+"shard": 4,
+"src": 1,
+"dst": 2,
+"text": "chat_text[4] WARM->COLD: behaviour=idle (88%), predicted 0.03 reads/epoch, density 0.051, trend steady; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 31,
+"dataset": "chat_text",
+"shard": 5,
+"src": 1,
+"dst": 2,
+"text": "chat_text[5] WARM->COLD: behaviour=idle (88%), predicted 0.03 reads/epoch, density 0.051, trend steady; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 32,
+"dataset": "chat_text",
+"shard": 6,
+"src": 1,
+"dst": 2,
+"text": "chat_text[6] WARM->COLD: behaviour=idle (88%), predicted 0.03 reads/epoch, density 0.051, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 29,
+"dataset": "chat_text",
+"shard": 3,
+"src": 1,
+"dst": 2,
+"text": "chat_text[3] WARM->COLD: behaviour=idle (88%), predicted 0.03 reads/epoch, density 0.057, trend steady; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 22,
+"policy": "Ours",
+"kind": "move",
+"tick": 574,
+"uid": 75,
+"dataset": "checkpoints",
+"shard": 0,
+"src": 2,
+"dst": 1,
+"text": "checkpoints[0] COLD->WARM: behaviour=repeated (60%), predicted 0.07 reads/epoch, density 0.618, trend falling; Q[H/W/C]=[-0.52,-0.51,-0.88]; policy promotion"
 },
 {
 "epoch": 28,
@@ -477,7 +537,7 @@
 "shard": 1,
 "src": 0,
 "dst": 2,
-"text": "checkpoints[1] HOT->COLD: behaviour=repeated (99%), predicted 0.00 reads/epoch, density 0.000, trend falling; Q[H/W/C]=[-0.46,-0.44,-0.54]; evicted to admit higher-value unit 77"
+"text": "checkpoints[1] HOT->COLD: behaviour=repeated (99%), predicted 0.00 reads/epoch, density 0.000, trend falling; Q[H/W/C]=[-0.32,-0.43,-0.46]; evicted to admit higher-value unit 77"
 },
 {
 "epoch": 28,
@@ -489,19 +549,55 @@
 "shard": 2,
 "src": 2,
 "dst": 0,
-"text": "checkpoints[2] COLD->HOT: behaviour=repeated (99%), predicted 2.60 reads/epoch, density 2.604, trend rising; Q[H/W/C]=[-1.14,-2.93,-4.92]; policy promotion"
+"text": "checkpoints[2] COLD->HOT: behaviour=repeated (99%), predicted 2.60 reads/epoch, density 21.541, trend rising; Q[H/W/C]=[-1.16,-2.72,-13.51]; policy promotion"
+},
+{
+"epoch": 30,
+"policy": "Ours",
+"kind": "move",
+"tick": 774,
+"uid": 6,
+"dataset": "imgnet_train",
+"shard": 6,
+"src": 1,
+"dst": 2,
+"text": "imgnet_train[6] WARM->COLD: behaviour=idle (90%), predicted 0.03 reads/epoch, density 0.037, trend falling; Q[H/W/C]=[-0.18,-0.05,-0.23]; evicted to admit higher-value unit 76"
+},
+{
+"epoch": 30,
+"policy": "Ours",
+"kind": "move",
+"tick": 774,
+"uid": 5,
+"dataset": "imgnet_train",
+"shard": 5,
+"src": 1,
+"dst": 2,
+"text": "imgnet_train[5] WARM->COLD: behaviour=idle (90%), predicted 0.04 reads/epoch, density 0.043, trend falling; Q[H/W/C]=[-0.18,-0.05,-0.23]; evicted to admit higher-value unit 76"
+},
+{
+"epoch": 30,
+"policy": "Ours",
+"kind": "move",
+"tick": 774,
+"uid": 76,
+"dataset": "checkpoints",
+"shard": 1,
+"src": 2,
+"dst": 1,
+"text": "checkpoints[1] COLD->WARM: behaviour=repeated (81%), predicted 0.01 reads/epoch, density 0.110, trend falling; Q[H/W/C]=[-0.48,-0.42,-1.10]; policy promotion"
 },
 {
 "epoch": 31,
 "policy": "Ours",
 "kind": "move",
 "tick": 799,
-"uid": 35,
-"dataset": "chat_text",
-"shard": 9,
-"src": 1,
+"uid": 10,
+"dataset": "imgnet_val",
+"shard": 2,
+"src": 0,
 "dst": 2,
-"text": "chat_text[9] WARM->COLD: behaviour=idle (95%), predicted 0.04 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 58"
+"text": "imgnet_val[2] HOT->COLD: behaviour=infrequent (45%), predicted 0.15 reads/epoch, density 0.175, trend falling; Q[H/W/C]=[-0.12,-0.11,-0.25]; evicted to admit higher-value unit 58"
 },
 {
 "epoch": 31,
@@ -512,212 +608,20 @@
 "dataset": "sensor_ts_b",
 "shard": 6,
 "src": 2,
-"dst": 1,
-"text": "sensor_ts_b[6] COLD->WARM: behaviour=repeated (69%), predicted 1.48 reads/epoch, density 0.123, trend rising; Q[H/W/C]=[-0.07,-0.06,-0.25]; policy promotion"
+"dst": 0,
+"text": "sensor_ts_b[6] COLD->HOT: behaviour=repeated (69%), predicted 1.48 reads/epoch, density 2.265, trend rising; Q[H/W/C]=[-0.06,-0.07,-0.14]; policy promotion"
 },
 {
-"epoch": 31,
+"epoch": 34,
 "policy": "Ours",
 "kind": "move",
-"tick": 799,
+"tick": 874,
 "uid": 44,
 "dataset": "sensor_ts",
 "shard": 2,
 "src": 1,
 "dst": 2,
-"text": "sensor_ts[2] WARM->COLD: behaviour=infrequent (98%), predicted 0.06 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 52"
-},
-{
-"epoch": 31,
-"policy": "Ours",
-"kind": "move",
-"tick": 799,
-"uid": 52,
-"dataset": "sensor_ts_b",
-"shard": 0,
-"src": 2,
-"dst": 1,
-"text": "sensor_ts_b[0] COLD->WARM: behaviour=repeated (69%), predicted 1.34 reads/epoch, density 0.112, trend rising; Q[H/W/C]=[-0.06,-0.04,-0.13]; policy promotion"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 10,
-"dataset": "imgnet_val",
-"shard": 2,
-"src": 0,
-"dst": 2,
-"text": "imgnet_val[2] HOT->COLD: behaviour=idle (48%), predicted 0.07 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy demotion"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 9,
-"dataset": "imgnet_val",
-"shard": 1,
-"src": 0,
-"dst": 2,
-"text": "imgnet_val[1] HOT->COLD: behaviour=idle (48%), predicted 0.08 reads/epoch, density 0.010, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy demotion"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 12,
-"dataset": "imgnet_val",
-"shard": 4,
-"src": 0,
-"dst": 2,
-"text": "imgnet_val[4] HOT->COLD: behaviour=idle (48%), predicted 0.10 reads/epoch, density 0.013, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy demotion"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 43,
-"dataset": "sensor_ts",
-"shard": 1,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[1] WARM->COLD: behaviour=infrequent (99%), predicted 0.05 reads/epoch, density 0.004, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 9"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 3,
-"dataset": "imgnet_train",
-"shard": 3,
-"src": 1,
-"dst": 2,
-"text": "imgnet_train[3] WARM->COLD: behaviour=idle (89%), predicted 0.04 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[-0.11,-0.04,-0.16]; evicted to admit higher-value unit 9"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 9,
-"dataset": "imgnet_val",
-"shard": 1,
-"src": 2,
-"dst": 1,
-"text": "imgnet_val[1] COLD->WARM: behaviour=idle (48%), predicted 0.08 reads/epoch, density 0.010, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy promotion"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 4,
-"dataset": "imgnet_train",
-"shard": 4,
-"src": 1,
-"dst": 2,
-"text": "imgnet_train[4] WARM->COLD: behaviour=idle (89%), predicted 0.04 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[-0.11,-0.04,-0.16]; evicted to admit higher-value unit 10"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 10,
-"dataset": "imgnet_val",
-"shard": 2,
-"src": 2,
-"dst": 1,
-"text": "imgnet_val[2] COLD->WARM: behaviour=idle (48%), predicted 0.07 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy promotion"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 47,
-"dataset": "sensor_ts",
-"shard": 5,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[5] WARM->COLD: behaviour=infrequent (99%), predicted 0.07 reads/epoch, density 0.006, trend steady; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 12"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 2,
-"dataset": "imgnet_train",
-"shard": 2,
-"src": 1,
-"dst": 2,
-"text": "imgnet_train[2] WARM->COLD: behaviour=idle (89%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[-0.11,-0.04,-0.16]; evicted to admit higher-value unit 12"
-},
-{
-"epoch": 32,
-"policy": "Ours",
-"kind": "move",
-"tick": 824,
-"uid": 12,
-"dataset": "imgnet_val",
-"shard": 4,
-"src": 2,
-"dst": 1,
-"text": "imgnet_val[4] COLD->WARM: behaviour=idle (48%), predicted 0.10 reads/epoch, density 0.013, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy promotion"
-},
-{
-"epoch": 33,
-"policy": "Ours",
-"kind": "move",
-"tick": 849,
-"uid": 48,
-"dataset": "sensor_ts",
-"shard": 6,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts[6] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.004, trend steady; Q[H/W/C]=[0.00,-0.01,-0.06]; evicted to admit higher-value unit 76"
-},
-{
-"epoch": 33,
-"policy": "Ours",
-"kind": "move",
-"tick": 849,
-"uid": 1,
-"dataset": "imgnet_train",
-"shard": 1,
-"src": 1,
-"dst": 2,
-"text": "imgnet_train[1] WARM->COLD: behaviour=idle (91%), predicted 0.05 reads/epoch, density 0.007, trend falling; Q[H/W/C]=[-0.33,-0.05,-0.17]; evicted to admit higher-value unit 76"
-},
-{
-"epoch": 33,
-"policy": "Ours",
-"kind": "move",
-"tick": 849,
-"uid": 0,
-"dataset": "imgnet_train",
-"shard": 0,
-"src": 1,
-"dst": 2,
-"text": "imgnet_train[0] WARM->COLD: behaviour=idle (91%), predicted 0.05 reads/epoch, density 0.007, trend falling; Q[H/W/C]=[-0.33,-0.05,-0.17]; evicted to admit higher-value unit 76"
-},
-{
-"epoch": 33,
-"policy": "Ours",
-"kind": "move",
-"tick": 849,
-"uid": 76,
-"dataset": "checkpoints",
-"shard": 1,
-"src": 2,
-"dst": 1,
-"text": "checkpoints[1] COLD->WARM: behaviour=repeated (50%), predicted 0.04 reads/epoch, density 0.043, trend falling; Q[H/W/C]=[-0.52,-0.40,-0.69]; policy promotion"
+"text": "sensor_ts[2] WARM->COLD: behaviour=infrequent (89%), predicted 0.02 reads/epoch, density 0.032, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 53"
 },
 {
 "epoch": 34,
@@ -729,19 +633,91 @@
 "shard": 1,
 "src": 2,
 "dst": 1,
-"text": "sensor_ts_b[1] COLD->WARM: behaviour=random (99%), predicted 2.21 reads/epoch, density 0.184, trend rising; Q[H/W/C]=[-0.05,-0.04,-0.10]; policy promotion"
+"text": "sensor_ts_b[1] COLD->WARM: behaviour=random (99%), predicted 2.21 reads/epoch, density 3.387, trend rising; Q[H/W/C]=[-0.04,-0.02,-0.08]; policy promotion"
 },
 {
 "epoch": 36,
 "policy": "Ours",
 "kind": "move",
 "tick": 924,
-"uid": 32,
-"dataset": "chat_text",
-"shard": 6,
+"uid": 42,
+"dataset": "sensor_ts",
+"shard": 0,
 "src": 1,
 "dst": 2,
-"text": "chat_text[6] WARM->COLD: behaviour=idle (97%), predicted 0.04 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 73"
+"text": "sensor_ts[0] WARM->COLD: behaviour=infrequent (99%), predicted 0.04 reads/epoch, density 0.067, trend steady; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 68"
+},
+{
+"epoch": 36,
+"policy": "Ours",
+"kind": "move",
+"tick": 924,
+"uid": 68,
+"dataset": "orders_tab",
+"shard": 0,
+"src": 2,
+"dst": 1,
+"text": "orders_tab[0] COLD->WARM: behaviour=sequential (99%), predicted 2.30 reads/epoch, density 4.118, trend rising; Q[H/W/C]=[-0.04,-0.03,-0.12]; policy promotion"
+},
+{
+"epoch": 36,
+"policy": "Ours",
+"kind": "move",
+"tick": 924,
+"uid": 28,
+"dataset": "chat_text",
+"shard": 2,
+"src": 1,
+"dst": 2,
+"text": "chat_text[2] WARM->COLD: behaviour=idle (97%), predicted 0.04 reads/epoch, density 0.074, trend steady; Q[H/W/C]=[0.00,-0.00,-0.07]; evicted to admit higher-value unit 69"
+},
+{
+"epoch": 36,
+"policy": "Ours",
+"kind": "move",
+"tick": 924,
+"uid": 69,
+"dataset": "orders_tab",
+"shard": 1,
+"src": 2,
+"dst": 1,
+"text": "orders_tab[1] COLD->WARM: behaviour=sequential (99%), predicted 2.21 reads/epoch, density 3.949, trend rising; Q[H/W/C]=[-0.04,-0.03,-0.12]; policy promotion"
+},
+{
+"epoch": 36,
+"policy": "Ours",
+"kind": "move",
+"tick": 924,
+"uid": 70,
+"dataset": "orders_tab",
+"shard": 2,
+"src": 2,
+"dst": 1,
+"text": "orders_tab[2] COLD->WARM: behaviour=sequential (99%), predicted 2.02 reads/epoch, density 3.615, trend rising; Q[H/W/C]=[-0.04,-0.03,-0.12]; policy promotion"
+},
+{
+"epoch": 36,
+"policy": "Ours",
+"kind": "move",
+"tick": 924,
+"uid": 27,
+"dataset": "chat_text",
+"shard": 1,
+"src": 1,
+"dst": 2,
+"text": "chat_text[1] WARM->COLD: behaviour=idle (97%), predicted 0.05 reads/epoch, density 0.080, trend steady; Q[H/W/C]=[0.00,-0.00,-0.07]; evicted to admit higher-value unit 71"
+},
+{
+"epoch": 36,
+"policy": "Ours",
+"kind": "move",
+"tick": 924,
+"uid": 71,
+"dataset": "orders_tab",
+"shard": 3,
+"src": 2,
+"dst": 1,
+"text": "orders_tab[3] COLD->WARM: behaviour=sequential (99%), predicted 1.86 reads/epoch, density 3.328, trend rising; Q[H/W/C]=[-0.04,-0.03,-0.12]; policy promotion"
 },
 {
 "epoch": 36,
@@ -753,7 +729,7 @@
 "shard": 5,
 "src": 2,
 "dst": 1,
-"text": "orders_tab[5] COLD->WARM: behaviour=sequential (99%), predicted 2.18 reads/epoch, density 0.136, trend rising; Q[H/W/C]=[-0.06,-0.03,-0.11]; policy promotion"
+"text": "orders_tab[5] COLD->WARM: behaviour=sequential (99%), predicted 2.18 reads/epoch, density 3.895, trend rising; Q[H/W/C]=[-0.04,-0.03,-0.12]; policy promotion"
 },
 {
 "epoch": 37,
@@ -764,116 +740,92 @@
 "dataset": "orders_tab",
 "shard": 4,
 "src": 2,
-"dst": 1,
-"text": "orders_tab[4] COLD->WARM: behaviour=sequential (100%), predicted 2.15 reads/epoch, density 0.134, trend rising; Q[H/W/C]=[-0.06,-0.04,-0.13]; policy promotion"
+"dst": 0,
+"text": "orders_tab[4] COLD->HOT: behaviour=sequential (100%), predicted 2.15 reads/epoch, density 3.845, trend rising; Q[H/W/C]=[-0.05,-0.06,-0.10]; policy promotion"
 },
 {
-"epoch": 37,
+"epoch": 38,
 "policy": "Ours",
 "kind": "move",
-"tick": 949,
-"uid": 10,
-"dataset": "imgnet_val",
-"shard": 2,
-"src": 1,
-"dst": 2,
-"text": "imgnet_val[2] WARM->COLD: behaviour=idle (80%), predicted 0.04 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[-0.33,-0.05,-0.17]; evicted to admit higher-value unit 0"
-},
-{
-"epoch": 37,
-"policy": "Ours",
-"kind": "move",
-"tick": 949,
-"uid": 0,
-"dataset": "imgnet_train",
-"shard": 0,
-"src": 2,
-"dst": 1,
-"text": "imgnet_train[0] COLD->WARM: behaviour=idle (89%), predicted 0.08 reads/epoch, density 0.010, trend falling; Q[H/W/C]=[-0.21,-0.11,-0.19]; policy promotion"
-},
-{
-"epoch": 37,
-"policy": "Ours",
-"kind": "move",
-"tick": 949,
-"uid": 9,
-"dataset": "imgnet_val",
-"shard": 1,
-"src": 1,
-"dst": 2,
-"text": "imgnet_val[1] WARM->COLD: behaviour=idle (80%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[-0.33,-0.05,-0.17]; evicted to admit higher-value unit 1"
-},
-{
-"epoch": 37,
-"policy": "Ours",
-"kind": "move",
-"tick": 949,
-"uid": 1,
-"dataset": "imgnet_train",
-"shard": 1,
-"src": 2,
-"dst": 1,
-"text": "imgnet_train[1] COLD->WARM: behaviour=idle (89%), predicted 0.08 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[-0.21,-0.11,-0.19]; policy promotion"
-},
-{
-"epoch": 37,
-"policy": "Ours",
-"kind": "move",
-"tick": 949,
+"tick": 974,
 "uid": 8,
 "dataset": "imgnet_val",
 "shard": 0,
-"src": 1,
+"src": 0,
 "dst": 2,
-"text": "imgnet_val[0] WARM->COLD: behaviour=idle (80%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[-0.33,-0.05,-0.17]; evicted to admit higher-value unit 2"
+"text": "imgnet_val[0] HOT->COLD: behaviour=idle (83%), predicted 0.03 reads/epoch, density 0.033, trend falling; Q[H/W/C]=[-0.12,-0.08,-0.15]; evicted to admit higher-value unit 78"
 },
 {
-"epoch": 37,
+"epoch": 38,
 "policy": "Ours",
 "kind": "move",
-"tick": 949,
-"uid": 2,
-"dataset": "imgnet_train",
-"shard": 2,
-"src": 2,
-"dst": 1,
-"text": "imgnet_train[2] COLD->WARM: behaviour=idle (89%), predicted 0.07 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[-0.21,-0.11,-0.19]; policy promotion"
-},
-{
-"epoch": 39,
-"policy": "Ours",
-"kind": "move",
-"tick": 999,
-"uid": 13,
+"tick": 974,
+"uid": 9,
 "dataset": "imgnet_val",
-"shard": 5,
-"src": 1,
-"dst": 2,
-"text": "imgnet_val[5] WARM->COLD: behaviour=idle (89%), predicted 0.03 reads/epoch, density 0.004, trend falling; Q[H/W/C]=[-0.11,-0.04,-0.16]; evicted to admit higher-value unit 37"
-},
-{
-"epoch": 39,
-"policy": "Ours",
-"kind": "move",
-"tick": 999,
-"uid": 37,
-"dataset": "speech_audio",
 "shard": 1,
+"src": 0,
+"dst": 2,
+"text": "imgnet_val[1] HOT->COLD: behaviour=idle (83%), predicted 0.03 reads/epoch, density 0.034, trend falling; Q[H/W/C]=[-0.12,-0.08,-0.15]; evicted to admit higher-value unit 78"
+},
+{
+"epoch": 38,
+"policy": "Ours",
+"kind": "move",
+"tick": 974,
+"uid": 78,
+"dataset": "checkpoints",
+"shard": 3,
 "src": 2,
-"dst": 1,
-"text": "speech_audio[1] COLD->WARM: behaviour=infrequent (90%), predicted 0.45 reads/epoch, density 0.056, trend rising; Q[H/W/C]=[-0.28,-0.24,-0.51]; policy promotion"
+"dst": 0,
+"text": "checkpoints[3] COLD->HOT: behaviour=repeated (76%), predicted 3.76 reads/epoch, density 31.077, trend rising; Q[H/W/C]=[-1.02,-1.92,-9.13]; policy promotion"
 },
 {
 "epoch": 39,
 "policy": "Ours",
 "kind": "move",
 "tick": 999,
-"uid": 12,
-"dataset": "imgnet_val",
-"shard": 4,
+"uid": 26,
+"dataset": "chat_text",
+"shard": 0,
 "src": 1,
 "dst": 2,
-"text": "imgnet_val[4] WARM->COLD: behaviour=idle (89%), predicted 0.03 reads/epoch, density 0.004, trend falling; Q[H/W/C]=[-0.11,-0.04,-0.16]; evicted to admit higher-value unit 41"
+"text": "chat_text[0] WARM->COLD: behaviour=idle (98%), predicted 0.04 reads/epoch, density 0.066, trend steady; Q[H/W/C]=[0.00,-0.00,-0.07]; evicted to admit higher-value unit 41"
+},
+{
+"epoch": 39,
+"policy": "Ours",
+"kind": "move",
+"tick": 999,
+"uid": 51,
+"dataset": "sensor_ts",
+"shard": 9,
+"src": 1,
+"dst": 2,
+"text": "sensor_ts[9] WARM->COLD: behaviour=infrequent (85%), predicted 0.05 reads/epoch, density 0.074, trend steady; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 41"
+},
+{
+"epoch": 39,
+"policy": "Ours",
+"kind": "move",
+"tick": 999,
+"uid": 50,
+"dataset": "sensor_ts",
+"shard": 8,
+"src": 1,
+"dst": 2,
+"text": "sensor_ts[8] WARM->COLD: behaviour=infrequent (85%), predicted 0.05 reads/epoch, density 0.076, trend steady; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 41"
+},
+{
+"epoch": 39,
+"policy": "Ours",
+"kind": "move",
+"tick": 999,
+"uid": 49,
+"dataset": "sensor_ts",
+"shard": 7,
+"src": 1,
+"dst": 2,
+"text": "sensor_ts[7] WARM->COLD: behaviour=infrequent (85%), predicted 0.05 reads/epoch, density 0.079, trend steady; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 41"
 },
 {
 "epoch": 39,
@@ -885,7 +837,7 @@
 "shard": 5,
 "src": 2,
 "dst": 1,
-"text": "speech_audio[5] COLD->WARM: behaviour=infrequent (90%), predicted 0.95 reads/epoch, density 0.119, trend rising; Q[H/W/C]=[-0.28,-0.24,-0.51]; policy promotion"
+"text": "speech_audio[5] COLD->WARM: behaviour=infrequent (90%), predicted 0.95 reads/epoch, density 1.177, trend rising; Q[H/W/C]=[-0.28,-0.27,-0.57]; policy promotion"
 },
 {
 "epoch": 40,
@@ -895,9 +847,57 @@
 "uid": 40,
 "dataset": "speech_audio",
 "shard": 4,
-"src": 2,
+"src": 1,
 "dst": 0,
-"text": "speech_audio[4] COLD->HOT: behaviour=repeated (100%), predicted 9.28 reads/epoch, density 1.160, trend rising; Q[H/W/C]=[-0.33,-0.52,-0.60]; policy promotion"
+"text": "speech_audio[4] WARM->HOT: behaviour=repeated (100%), predicted 9.28 reads/epoch, density 11.477, trend rising; Q[H/W/C]=[-0.24,-0.35,-0.86]; policy promotion"
+},
+{
+"epoch": 41,
+"policy": "Ours",
+"kind": "move",
+"tick": 1049,
+"uid": 13,
+"dataset": "imgnet_val",
+"shard": 5,
+"src": 0,
+"dst": 2,
+"text": "imgnet_val[5] HOT->COLD: behaviour=idle (92%), predicted 0.04 reads/epoch, density 0.044, trend falling; Q[H/W/C]=[-0.11,-0.24,-0.23]; evicted to admit higher-value unit 76"
+},
+{
+"epoch": 41,
+"policy": "Ours",
+"kind": "move",
+"tick": 1049,
+"uid": 12,
+"dataset": "imgnet_val",
+"shard": 4,
+"src": 0,
+"dst": 2,
+"text": "imgnet_val[4] HOT->COLD: behaviour=idle (92%), predicted 0.04 reads/epoch, density 0.046, trend falling; Q[H/W/C]=[-0.11,-0.24,-0.23]; evicted to admit higher-value unit 76"
+},
+{
+"epoch": 41,
+"policy": "Ours",
+"kind": "move",
+"tick": 1049,
+"uid": 76,
+"dataset": "checkpoints",
+"shard": 1,
+"src": 1,
+"dst": 0,
+"text": "checkpoints[1] WARM->HOT: behaviour=infrequent (85%), predicted 0.03 reads/epoch, density 0.244, trend falling; Q[H/W/C]=[-0.32,-0.49,-0.43]; policy promotion"
+},
+{
+"epoch": 42,
+"policy": "Ours",
+"kind": "move",
+"tick": 1074,
+"uid": 11,
+"dataset": "imgnet_val",
+"shard": 3,
+"src": 0,
+"dst": 1,
+"text": "imgnet_val[3] HOT->WARM: behaviour=idle (91%), predicted 0.05 reads/epoch, density 0.058, trend falling; Q[H/W/C]=[-0.11,-0.24,-0.23]; evicted to admit higher-value unit 41"
 },
 {
 "epoch": 42,
@@ -909,43 +909,7 @@
 "shard": 5,
 "src": 1,
 "dst": 0,
-"text": "speech_audio[5] WARM->HOT: behaviour=repeated (99%), predicted 3.93 reads/epoch, density 0.491, trend rising; Q[H/W/C]=[-0.22,-0.32,-0.87]; policy promotion"
-},
-{
-"epoch": 42,
-"policy": "Ours",
-"kind": "move",
-"tick": 1074,
-"uid": 55,
-"dataset": "sensor_ts_b",
-"shard": 3,
-"src": 2,
-"dst": 1,
-"text": "sensor_ts_b[3] COLD->WARM: behaviour=random (99%), predicted 1.50 reads/epoch, density 0.125, trend steady; Q[H/W/C]=[-0.06,-0.05,-0.12]; policy promotion"
-},
-{
-"epoch": 45,
-"policy": "Ours",
-"kind": "move",
-"tick": 1149,
-"uid": 75,
-"dataset": "checkpoints",
-"shard": 0,
-"src": 0,
-"dst": 2,
-"text": "checkpoints[0] HOT->COLD: behaviour=repeated (100%), predicted 0.04 reads/epoch, density 0.039, trend steady; Q[H/W/C]=[-0.28,-0.38,-0.46]; evicted to admit higher-value unit 76"
-},
-{
-"epoch": 45,
-"policy": "Ours",
-"kind": "move",
-"tick": 1149,
-"uid": 76,
-"dataset": "checkpoints",
-"shard": 1,
-"src": 1,
-"dst": 0,
-"text": "checkpoints[1] WARM->HOT: behaviour=repeated (100%), predicted 6.89 reads/epoch, density 6.888, trend rising; Q[H/W/C]=[-0.68,-2.10,-4.64]; policy promotion"
+"text": "speech_audio[5] WARM->HOT: behaviour=repeated (99%), predicted 3.93 reads/epoch, density 4.860, trend rising; Q[H/W/C]=[-0.20,-0.33,-0.97]; policy promotion"
 },
 {
 "epoch": 48,
@@ -957,7 +921,7 @@
 "shard": 2,
 "src": 0,
 "dst": 2,
-"text": "checkpoints[2] HOT->COLD: behaviour=repeated (100%), predicted 0.01 reads/epoch, density 0.011, trend falling; Q[H/W/C]=[-0.35,-0.34,-0.78]; evicted to admit higher-value unit 79"
+"text": "checkpoints[2] HOT->COLD: behaviour=repeated (100%), predicted 0.01 reads/epoch, density 0.091, trend falling; Q[H/W/C]=[-0.34,-0.40,-0.59]; evicted to admit higher-value unit 79"
 },
 {
 "epoch": 48,
@@ -969,139 +933,127 @@
 "shard": 4,
 "src": 1,
 "dst": 0,
-"text": "checkpoints[4] WARM->HOT: behaviour=repeated (100%), predicted 4.06 reads/epoch, density 4.064, trend rising; Q[H/W/C]=[-0.72,-1.66,-4.70]; policy promotion"
+"text": "checkpoints[4] WARM->HOT: behaviour=repeated (100%), predicted 4.06 reads/epoch, density 33.614, trend rising; Q[H/W/C]=[-0.82,-1.60,-7.32]; policy promotion"
 },
 {
-"epoch": 50,
+"epoch": 51,
 "policy": "Ours",
 "kind": "move",
-"tick": 1274,
-"uid": 36,
-"dataset": "speech_audio",
-"shard": 0,
-"src": 2,
-"dst": 1,
-"text": "speech_audio[0] COLD->WARM: behaviour=repeated (57%), predicted 0.58 reads/epoch, density 0.073, trend rising; Q[H/W/C]=[-0.28,-0.22,-0.30]; policy promotion"
-},
-{
-"epoch": 50,
-"policy": "Ours",
-"kind": "move",
-"tick": 1274,
-"uid": 38,
-"dataset": "speech_audio",
+"tick": 1299,
+"uid": 77,
+"dataset": "checkpoints",
 "shard": 2,
 "src": 2,
 "dst": 1,
-"text": "speech_audio[2] COLD->WARM: behaviour=repeated (57%), predicted 0.44 reads/epoch, density 0.055, trend rising; Q[H/W/C]=[-0.28,-0.22,-0.30]; policy promotion"
+"text": "checkpoints[2] COLD->WARM: behaviour=repeated (44%), predicted 0.01 reads/epoch, density 0.078, trend falling; Q[H/W/C]=[-0.48,-0.42,-1.10]; policy promotion"
 },
 {
-"epoch": 50,
+"epoch": 51,
 "policy": "Ours",
 "kind": "move",
-"tick": 1274,
-"uid": 3,
-"dataset": "imgnet_train",
-"shard": 3,
-"src": 2,
-"dst": 1,
-"text": "imgnet_train[3] COLD->WARM: behaviour=bursty (81%), predicted 0.47 reads/epoch, density 0.059, trend rising; Q[H/W/C]=[-0.31,-0.21,-0.28]; policy promotion"
-},
-{
-"epoch": 50,
-"policy": "Ours",
-"kind": "move",
-"tick": 1274,
+"tick": 1299,
 "uid": 17,
 "dataset": "wiki_text",
 "shard": 3,
 "src": 1,
 "dst": 2,
-"text": "wiki_text[3] WARM->COLD: behaviour=infrequent (98%), predicted 0.00 reads/epoch, density 0.000, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
+"text": "wiki_text[3] WARM->COLD: behaviour=infrequent (98%), predicted 0.03 reads/epoch, density 0.050, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 0"
 },
 {
-"epoch": 50,
+"epoch": 51,
 "policy": "Ours",
 "kind": "move",
-"tick": 1274,
-"uid": 20,
-"dataset": "wiki_text",
-"shard": 6,
-"src": 1,
-"dst": 2,
-"text": "wiki_text[6] WARM->COLD: behaviour=infrequent (98%), predicted 0.00 reads/epoch, density 0.000, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 4"
-},
-{
-"epoch": 50,
-"policy": "Ours",
-"kind": "move",
-"tick": 1274,
-"uid": 4,
-"dataset": "imgnet_train",
-"shard": 4,
-"src": 2,
-"dst": 1,
-"text": "imgnet_train[4] COLD->WARM: behaviour=bursty (81%), predicted 0.46 reads/epoch, density 0.057, trend rising; Q[H/W/C]=[-0.31,-0.21,-0.28]; policy promotion"
-},
-{
-"epoch": 50,
-"policy": "Ours",
-"kind": "move",
-"tick": 1274,
-"uid": 14,
-"dataset": "wiki_text",
-"shard": 0,
-"src": 1,
-"dst": 2,
-"text": "wiki_text[0] WARM->COLD: behaviour=infrequent (98%), predicted 0.02 reads/epoch, density 0.003, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
-},
-{
-"epoch": 50,
-"policy": "Ours",
-"kind": "move",
-"tick": 1274,
+"tick": 1299,
 "uid": 16,
 "dataset": "wiki_text",
 "shard": 2,
 "src": 1,
 "dst": 2,
-"text": "wiki_text[2] WARM->COLD: behaviour=infrequent (98%), predicted 0.02 reads/epoch, density 0.003, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
+"text": "wiki_text[2] WARM->COLD: behaviour=infrequent (98%), predicted 0.04 reads/epoch, density 0.064, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 0"
 },
 {
-"epoch": 50,
+"epoch": 51,
 "policy": "Ours",
 "kind": "move",
-"tick": 1274,
-"uid": 25,
-"dataset": "wiki_text",
-"shard": 11,
-"src": 1,
-"dst": 2,
-"text": "wiki_text[11] WARM->COLD: behaviour=infrequent (98%), predicted 0.02 reads/epoch, density 0.003, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
+"tick": 1299,
+"uid": 0,
+"dataset": "imgnet_train",
+"shard": 0,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[0] COLD->WARM: behaviour=sequential (100%), predicted 1.44 reads/epoch, density 1.701, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
 },
 {
-"epoch": 50,
+"epoch": 51,
 "policy": "Ours",
 "kind": "move",
-"tick": 1274,
+"tick": 1299,
 "uid": 15,
 "dataset": "wiki_text",
 "shard": 1,
 "src": 1,
 "dst": 2,
-"text": "wiki_text[1] WARM->COLD: behaviour=infrequent (98%), predicted 0.02 reads/epoch, density 0.003, trend falling; Q[H/W/C]=[0.00,-0.00,-0.05]; evicted to admit higher-value unit 5"
+"text": "wiki_text[1] WARM->COLD: behaviour=infrequent (98%), predicted 0.04 reads/epoch, density 0.071, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 1"
 },
 {
-"epoch": 50,
+"epoch": 51,
 "policy": "Ours",
 "kind": "move",
-"tick": 1274,
-"uid": 5,
+"tick": 1299,
+"uid": 25,
+"dataset": "wiki_text",
+"shard": 11,
+"src": 1,
+"dst": 2,
+"text": "wiki_text[11] WARM->COLD: behaviour=infrequent (98%), predicted 0.04 reads/epoch, density 0.071, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 1"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 14,
+"dataset": "wiki_text",
+"shard": 0,
+"src": 1,
+"dst": 2,
+"text": "wiki_text[0] WARM->COLD: behaviour=infrequent (98%), predicted 0.04 reads/epoch, density 0.073, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 1"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 77,
+"dataset": "checkpoints",
+"shard": 2,
+"src": 1,
+"dst": 2,
+"text": "checkpoints[2] WARM->COLD: behaviour=repeated (44%), predicted 0.01 reads/epoch, density 0.078, trend falling; Q[H/W/C]=[-0.48,-0.42,-1.10]; evicted to admit higher-value unit 1"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 1,
 "dataset": "imgnet_train",
-"shard": 5,
+"shard": 1,
 "src": 2,
 "dst": 1,
-"text": "imgnet_train[5] COLD->WARM: behaviour=bursty (81%), predicted 0.45 reads/epoch, density 0.056, trend rising; Q[H/W/C]=[-0.31,-0.21,-0.28]; policy promotion"
+"text": "imgnet_train[1] COLD->WARM: behaviour=sequential (100%), predicted 2.33 reads/epoch, density 2.760, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 2,
+"dataset": "imgnet_train",
+"shard": 2,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[2] COLD->WARM: behaviour=sequential (100%), predicted 2.24 reads/epoch, density 2.656, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
 },
 {
 "epoch": 51,
@@ -1113,7 +1065,19 @@
 "shard": 7,
 "src": 1,
 "dst": 2,
-"text": "wiki_text[7] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
+"text": "wiki_text[7] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.079, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 3"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 3,
+"dataset": "imgnet_train",
+"shard": 3,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[3] COLD->WARM: behaviour=sequential (100%), predicted 2.07 reads/epoch, density 2.451, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
 },
 {
 "epoch": 51,
@@ -1125,7 +1089,7 @@
 "shard": 8,
 "src": 1,
 "dst": 2,
-"text": "wiki_text[8] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
+"text": "wiki_text[8] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.080, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 4"
 },
 {
 "epoch": 51,
@@ -1137,55 +1101,7 @@
 "shard": 5,
 "src": 1,
 "dst": 2,
-"text": "wiki_text[5] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
-},
-{
-"epoch": 51,
-"policy": "Ours",
-"kind": "move",
-"tick": 1299,
-"uid": 23,
-"dataset": "wiki_text",
-"shard": 9,
-"src": 1,
-"dst": 2,
-"text": "wiki_text[9] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 6"
-},
-{
-"epoch": 51,
-"policy": "Ours",
-"kind": "move",
-"tick": 1299,
-"uid": 6,
-"dataset": "imgnet_train",
-"shard": 6,
-"src": 2,
-"dst": 1,
-"text": "imgnet_train[6] COLD->WARM: behaviour=sequential (100%), predicted 1.62 reads/epoch, density 0.203, trend rising; Q[H/W/C]=[-0.36,-0.34,-0.47]; policy promotion"
-},
-{
-"epoch": 51,
-"policy": "Ours",
-"kind": "move",
-"tick": 1299,
-"uid": 18,
-"dataset": "wiki_text",
-"shard": 4,
-"src": 1,
-"dst": 2,
-"text": "wiki_text[4] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.006, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 7"
-},
-{
-"epoch": 51,
-"policy": "Ours",
-"kind": "move",
-"tick": 1299,
-"uid": 24,
-"dataset": "wiki_text",
-"shard": 10,
-"src": 1,
-"dst": 2,
-"text": "wiki_text[10] WARM->COLD: behaviour=infrequent (98%), predicted 0.06 reads/epoch, density 0.008, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 7"
+"text": "wiki_text[5] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.084, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 4"
 },
 {
 "epoch": 51,
@@ -1197,7 +1113,151 @@
 "shard": 3,
 "src": 1,
 "dst": 2,
-"text": "imgnet_val[3] WARM->COLD: behaviour=idle (88%), predicted 0.07 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[-0.11,-0.04,-0.16]; evicted to admit higher-value unit 7"
+"text": "imgnet_val[3] WARM->COLD: behaviour=idle (88%), predicted 0.07 reads/epoch, density 0.085, trend falling; Q[H/W/C]=[-0.18,-0.05,-0.23]; evicted to admit higher-value unit 4"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 4,
+"dataset": "imgnet_train",
+"shard": 4,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[4] COLD->WARM: behaviour=sequential (100%), predicted 1.92 reads/epoch, density 2.267, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 23,
+"dataset": "wiki_text",
+"shard": 9,
+"src": 1,
+"dst": 2,
+"text": "wiki_text[9] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.085, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 5"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 18,
+"dataset": "wiki_text",
+"shard": 4,
+"src": 1,
+"dst": 2,
+"text": "wiki_text[4] WARM->COLD: behaviour=infrequent (98%), predicted 0.05 reads/epoch, density 0.085, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 5"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 5,
+"dataset": "imgnet_train",
+"shard": 5,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[5] COLD->WARM: behaviour=sequential (100%), predicted 1.74 reads/epoch, density 2.058, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 39,
+"dataset": "speech_audio",
+"shard": 3,
+"src": 1,
+"dst": 2,
+"text": "speech_audio[3] WARM->COLD: behaviour=idle (57%), predicted 0.07 reads/epoch, density 0.086, trend steady; Q[H/W/C]=[-0.08,-0.05,-0.17]; evicted to admit higher-value unit 6"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 20,
+"dataset": "wiki_text",
+"shard": 6,
+"src": 1,
+"dst": 2,
+"text": "wiki_text[6] WARM->COLD: behaviour=infrequent (98%), predicted 0.06 reads/epoch, density 0.100, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 6"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 6,
+"dataset": "imgnet_train",
+"shard": 6,
+"src": 2,
+"dst": 1,
+"text": "imgnet_train[6] COLD->WARM: behaviour=sequential (100%), predicted 1.62 reads/epoch, density 1.921, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 24,
+"dataset": "wiki_text",
+"shard": 10,
+"src": 1,
+"dst": 2,
+"text": "wiki_text[10] WARM->COLD: behaviour=infrequent (98%), predicted 0.06 reads/epoch, density 0.106, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 7"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 48,
+"dataset": "sensor_ts",
+"shard": 6,
+"src": 1,
+"dst": 2,
+"text": "sensor_ts[6] WARM->COLD: behaviour=infrequent (99%), predicted 0.10 reads/epoch, density 0.150, trend rising; Q[H/W/C]=[0.00,-0.01,-0.04]; evicted to admit higher-value unit 7"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 46,
+"dataset": "sensor_ts",
+"shard": 4,
+"src": 1,
+"dst": 2,
+"text": "sensor_ts[4] WARM->COLD: behaviour=infrequent (99%), predicted 0.10 reads/epoch, density 0.153, trend steady; Q[H/W/C]=[0.00,-0.00,-0.03]; evicted to admit higher-value unit 7"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 45,
+"dataset": "sensor_ts",
+"shard": 3,
+"src": 1,
+"dst": 2,
+"text": "sensor_ts[3] WARM->COLD: behaviour=infrequent (99%), predicted 0.10 reads/epoch, density 0.154, trend rising; Q[H/W/C]=[0.00,-0.01,-0.04]; evicted to admit higher-value unit 7"
+},
+{
+"epoch": 51,
+"policy": "Ours",
+"kind": "move",
+"tick": 1299,
+"uid": 75,
+"dataset": "checkpoints",
+"shard": 0,
+"src": 1,
+"dst": 2,
+"text": "checkpoints[0] WARM->COLD: behaviour=repeated (44%), predicted 0.02 reads/epoch, density 0.174, trend steady; Q[H/W/C]=[-0.20,-0.12,-0.50]; evicted to admit higher-value unit 7"
 },
 {
 "epoch": 51,
@@ -1209,31 +1269,7 @@
 "shard": 7,
 "src": 2,
 "dst": 1,
-"text": "imgnet_train[7] COLD->WARM: behaviour=sequential (100%), predicted 1.46 reads/epoch, density 0.183, trend rising; Q[H/W/C]=[-0.36,-0.34,-0.47]; policy promotion"
-},
-{
-"epoch": 52,
-"policy": "Ours",
-"kind": "move",
-"tick": 1324,
-"uid": 41,
-"dataset": "speech_audio",
-"shard": 5,
-"src": 0,
-"dst": 2,
-"text": "speech_audio[5] HOT->COLD: behaviour=idle (50%), predicted 0.08 reads/epoch, density 0.010, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy demotion"
-},
-{
-"epoch": 52,
-"policy": "Ours",
-"kind": "move",
-"tick": 1324,
-"uid": 40,
-"dataset": "speech_audio",
-"shard": 4,
-"src": 0,
-"dst": 2,
-"text": "speech_audio[4] HOT->COLD: behaviour=idle (50%), predicted 0.09 reads/epoch, density 0.011, trend falling; Q[H/W/C]=[-0.14,-0.09,-0.19]; policy demotion"
+"text": "imgnet_train[7] COLD->WARM: behaviour=sequential (100%), predicted 1.46 reads/epoch, density 1.730, trend rising; Q[H/W/C]=[-0.32,-0.31,-0.37]; policy promotion"
 },
 {
 "epoch": 53,
@@ -1245,7 +1281,19 @@
 "shard": 1,
 "src": 1,
 "dst": 2,
-"text": "sensor_ts_b[1] WARM->COLD: behaviour=bursty (98%), predicted 0.02 reads/epoch, density 0.002, trend falling; Q[H/W/C]=[0.00,-0.01,-0.07]; evicted to admit higher-value unit 77"
+"text": "sensor_ts_b[1] WARM->COLD: behaviour=bursty (98%), predicted 0.02 reads/epoch, density 0.030, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 75"
+},
+{
+"epoch": 53,
+"policy": "Ours",
+"kind": "move",
+"tick": 1349,
+"uid": 75,
+"dataset": "checkpoints",
+"shard": 0,
+"src": 2,
+"dst": 1,
+"text": "checkpoints[0] COLD->WARM: behaviour=infrequent (60%), predicted 0.04 reads/epoch, density 0.296, trend steady; Q[H/W/C]=[-0.55,-0.42,-0.77]; policy promotion"
 },
 {
 "epoch": 53,
@@ -1257,79 +1305,7 @@
 "shard": 0,
 "src": 1,
 "dst": 2,
-"text": "sensor_ts_b[0] WARM->COLD: behaviour=bursty (98%), predicted 0.06 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[0.00,-0.01,-0.07]; evicted to admit higher-value unit 77"
-},
-{
-"epoch": 53,
-"policy": "Ours",
-"kind": "move",
-"tick": 1349,
-"uid": 58,
-"dataset": "sensor_ts_b",
-"shard": 6,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts_b[6] WARM->COLD: behaviour=bursty (98%), predicted 0.06 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[0.00,-0.01,-0.07]; evicted to admit higher-value unit 77"
-},
-{
-"epoch": 53,
-"policy": "Ours",
-"kind": "move",
-"tick": 1349,
-"uid": 55,
-"dataset": "sensor_ts_b",
-"shard": 3,
-"src": 1,
-"dst": 2,
-"text": "sensor_ts_b[3] WARM->COLD: behaviour=bursty (98%), predicted 0.06 reads/epoch, density 0.005, trend falling; Q[H/W/C]=[0.00,-0.01,-0.07]; evicted to admit higher-value unit 77"
-},
-{
-"epoch": 53,
-"policy": "Ours",
-"kind": "move",
-"tick": 1349,
-"uid": 72,
-"dataset": "orders_tab",
-"shard": 4,
-"src": 1,
-"dst": 2,
-"text": "orders_tab[4] WARM->COLD: behaviour=infrequent (63%), predicted 0.14 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 77"
-},
-{
-"epoch": 53,
-"policy": "Ours",
-"kind": "move",
-"tick": 1349,
-"uid": 73,
-"dataset": "orders_tab",
-"shard": 5,
-"src": 1,
-"dst": 2,
-"text": "orders_tab[5] WARM->COLD: behaviour=infrequent (63%), predicted 0.14 reads/epoch, density 0.009, trend falling; Q[H/W/C]=[0.00,-0.00,-0.04]; evicted to admit higher-value unit 77"
-},
-{
-"epoch": 53,
-"policy": "Ours",
-"kind": "move",
-"tick": 1349,
-"uid": 38,
-"dataset": "speech_audio",
-"shard": 2,
-"src": 1,
-"dst": 2,
-"text": "speech_audio[2] WARM->COLD: behaviour=idle (57%), predicted 0.09 reads/epoch, density 0.012, trend rising; Q[H/W/C]=[0.00,-0.04,-0.35]; evicted to admit higher-value unit 77"
-},
-{
-"epoch": 53,
-"policy": "Ours",
-"kind": "move",
-"tick": 1349,
-"uid": 77,
-"dataset": "checkpoints",
-"shard": 2,
-"src": 2,
-"dst": 1,
-"text": "checkpoints[2] COLD->WARM: behaviour=infrequent (60%), predicted 0.03 reads/epoch, density 0.030, trend falling; Q[H/W/C]=[-0.58,-0.44,-3.52]; policy promotion"
+"text": "sensor_ts_b[0] WARM->COLD: behaviour=bursty (98%), predicted 0.06 reads/epoch, density 0.085, trend falling; Q[H/W/C]=[0.00,-0.00,-0.06]; evicted to admit higher-value unit 33"
 },
 {
 "epoch": 53,
@@ -1341,6 +1317,54 @@
 "shard": 7,
 "src": 2,
 "dst": 1,
-"text": "chat_text[7] COLD->WARM: behaviour=infrequent (91%), predicted 0.79 reads/epoch, density 0.099, trend rising; Q[H/W/C]=[-0.06,-0.05,-0.11]; policy promotion"
+"text": "chat_text[7] COLD->WARM: behaviour=infrequent (91%), predicted 0.79 reads/epoch, density 1.316, trend rising; Q[H/W/C]=[-0.05,-0.02,-0.12]; policy promotion"
+},
+{
+"epoch": 58,
+"policy": "Ours",
+"kind": "move",
+"tick": 1474,
+"uid": 40,
+"dataset": "speech_audio",
+"shard": 4,
+"src": 0,
+"dst": 2,
+"text": "speech_audio[4] HOT->COLD: behaviour=infrequent (96%), predicted 0.06 reads/epoch, density 0.070, trend falling; Q[H/W/C]=[-0.13,-0.13,-0.23]; evicted to admit higher-value unit 80"
+},
+{
+"epoch": 58,
+"policy": "Ours",
+"kind": "move",
+"tick": 1474,
+"uid": 41,
+"dataset": "speech_audio",
+"shard": 5,
+"src": 0,
+"dst": 2,
+"text": "speech_audio[5] HOT->COLD: behaviour=infrequent (96%), predicted 0.06 reads/epoch, density 0.072, trend falling; Q[H/W/C]=[-0.13,-0.13,-0.23]; evicted to admit higher-value unit 80"
+},
+{
+"epoch": 58,
+"policy": "Ours",
+"kind": "move",
+"tick": 1474,
+"uid": 79,
+"dataset": "checkpoints",
+"shard": 4,
+"src": 0,
+"dst": 2,
+"text": "checkpoints[4] HOT->COLD: behaviour=repeated (99%), predicted 0.01 reads/epoch, density 0.074, trend falling; Q[H/W/C]=[-0.34,-0.40,-0.59]; evicted to admit higher-value unit 80"
+},
+{
+"epoch": 58,
+"policy": "Ours",
+"kind": "move",
+"tick": 1474,
+"uid": 80,
+"dataset": "checkpoints",
+"shard": 5,
+"src": 2,
+"dst": 0,
+"text": "checkpoints[5] COLD->HOT: behaviour=repeated (99%), predicted 3.28 reads/epoch, density 27.114, trend rising; Q[H/W/C]=[-1.16,-2.72,-13.51]; policy promotion"
 }
 ]

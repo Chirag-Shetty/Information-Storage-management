@@ -1,14 +1,14 @@
-ep    0 eps 0.35 time 179s migGB 24.5 hot_hit 0.37 visited 526
-ep   50 eps 0.31 time 97s migGB 11.1 hot_hit 0.30 visited 2285
-ep  100 eps 0.28 time 110s migGB 10.3 hot_hit 0.28 visited 2503
-ep  150 eps 0.24 time 131s migGB 21.3 hot_hit 0.21 visited 2626
-ep  200 eps 0.20 time 122s migGB 9.4 hot_hit 0.27 visited 2723
-ep  250 eps 0.17 time 106s migGB 13.6 hot_hit 0.27 visited 2752
-ep  300 eps 0.13 time 151s migGB 11.1 hot_hit 0.19 visited 2791
-ep  350 eps 0.09 time 107s migGB 12.3 hot_hit 0.22 visited 2820
-ep  400 eps 0.06 time 127s migGB 13.1 hot_hit 0.26 visited 2859
-ep  450 eps 0.03 time 115s migGB 9.2 hot_hit 0.48 visited 2873
-ep  500 eps 0.03 time 124s migGB 13.0 hot_hit 0.27 visited 2891
-ep  550 eps 0.03 time 142s migGB 12.5 hot_hit 0.26 visited 2898
-ep  599 eps 0.03 time 155s migGB 16.9 hot_hit 0.30 visited 2910
-done 379.66288113594055
+ep    0 eps 0.35 time 170s migGB 23.8 hot_hit 0.36 visited 551
+ep   50 eps 0.31 time 94s migGB 10.6 hot_hit 0.42 visited 2299
+ep  100 eps 0.28 time 119s migGB 10.7 hot_hit 0.19 visited 2506
+ep  150 eps 0.24 time 135s migGB 20.9 hot_hit 0.28 visited 2612
+ep  200 eps 0.20 time 129s migGB 12.2 hot_hit 0.23 visited 2716
+ep  250 eps 0.17 time 102s migGB 11.5 hot_hit 0.39 visited 2749
+ep  300 eps 0.13 time 138s migGB 9.2 hot_hit 0.43 visited 2791
+ep  350 eps 0.09 time 109s migGB 12.8 hot_hit 0.27 visited 2831
+ep  400 eps 0.06 time 137s migGB 19.4 hot_hit 0.32 visited 2869
+ep  450 eps 0.03 time 130s migGB 10.6 hot_hit 0.40 visited 2879
+ep  500 eps 0.03 time 123s migGB 12.6 hot_hit 0.36 visited 2889
+ep  550 eps 0.03 time 130s migGB 12.4 hot_hit 0.36 visited 2893
+ep  599 eps 0.03 time 139s migGB 12.6 hot_hit 0.48 visited 2901
+done 2571.5073747634888

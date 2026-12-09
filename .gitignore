@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.pyc
+results/real/ckpt_s*/
+results/real/*.pt

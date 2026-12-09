@@ -1,0 +1,11 @@
+seed,units_COLD_HOT_COLD,units_COLD_WARM_COLD,datasets_with_COLD_HOT_COLD
+0,1,9,speech_audio
+1,2,15,speech_audio
+2,2,19,speech_audio
+3,2,13,"imgnet_val,speech_audio"
+4,1,17,sensor_ts
+5,2,19,"imgnet_val,speech_audio"
+6,1,13,speech_audio
+7,9,6,"imgnet_val,sensor_ts_b,speech_audio"
+8,2,18,"sensor_ts_b,speech_audio"
+9,4,15,"imgnet_val,speech_audio"

@@ -29,7 +29,7 @@ E1 held-out random scenarios
   [E1] random3027 done
   [E1] random3028 done
   [E1] random3029 done
-C:\Users\chira\Desktop\ism-el1\scripts\run_experiments.py:77: RuntimeWarning: divide by zero encountered in scalar divide
+C:\Users\chira\Desktop\ism-el1\scripts\run_experiments.py:99: RuntimeWarning: divide by zero encountered in scalar divide
   "ours_win_rate": float((d > 0).mean()), "rel_improve_%": 100 * d.mean() / piv[p].mean()})
 E2 demo scenario
   [E2] demo0 done
@@ -183,4 +183,7 @@ E3 sensitivity
   [cold_read_bw=419430400] random3007 done
   [cold_read_bw=419430400] random3008 done
   [cold_read_bw=419430400] random3009 done
-all done 192.17642617225647
+E5a model quality, in-distribution vs shifted generator
+in_distribution acc 0.902 f1 0.888 maj 0.284 | MAE xgb 0.510 ewma 0.597 last 0.616 | AUC xgb 0.905 ewma 0.855
+shifted_generator acc 0.656 f1 0.635 maj 0.237 | MAE xgb 0.385 ewma 0.391 last 0.396 | AUC xgb 0.816 ewma 0.776
+all done 1057.864509820938

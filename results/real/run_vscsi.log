@@ -1,0 +1,31 @@
+[vscsi_w0] T=1500 units=91 total=22.75GB reads=37500 | adaptation window 600 ticks, eval window 900
+   done in 54s
+   Ours-zeroshot          time     361.5  lat    184.1ms  mig    142.8GB  hot 0.05
+   Ours                   time      80.7  lat     26.8ms  mig     16.5GB  hot 0.75
+   PredGreedy             time     122.4  lat     92.1ms  mig     11.5GB  hot 0.63
+   FreqTier-Gated         time     105.9  lat     57.3ms  mig     18.2GB  hot 0.77
+   FreqTier               time     140.8  lat     36.8ms  mig     60.8GB  hot 0.84
+   LRU                    time      90.0  lat      1.6ms  mig     94.2GB  hot 1.00
+   Static                 time     213.4  lat    236.2ms  mig      0.0GB  hot 0.02
+   Oracle                 time     112.9  lat      1.9ms  mig     51.2GB  hot 0.99
+[vscsi_w1] T=1500 units=91 total=22.75GB reads=37500 | adaptation window 600 ticks, eval window 900
+   done in 51s
+   Ours-zeroshot          time     309.7  lat    128.0ms  mig    136.8GB  hot 0.12
+   Ours                   time     123.2  lat     60.5ms  mig     37.5GB  hot 0.31
+   PredGreedy             time     124.9  lat    101.9ms  mig     14.0GB  hot 0.27
+   FreqTier-Gated         time     121.6  lat     87.0ms  mig     18.5GB  hot 0.33
+   FreqTier               time     192.5  lat     36.9ms  mig    124.0GB  hot 0.72
+   LRU                    time     254.7  lat      3.3ms  mig    349.2GB  hot 0.98
+   Static                 time     111.6  lat    111.8ms  mig      0.0GB  hot 0.29
+   Oracle                 time     222.9  lat      2.4ms  mig    141.8GB  hot 0.95
+[vscsi_w2] T=1500 units=91 total=22.75GB reads=37500 | adaptation window 600 ticks, eval window 900
+   done in 123s
+   Ours-zeroshot          time     391.1  lat    193.7ms  mig    163.0GB  hot 0.09
+   Ours                   time     111.8  lat     89.5ms  mig     13.0GB  hot 0.39
+   PredGreedy             time     143.6  lat    129.2ms  mig     11.2GB  hot 0.45
+   FreqTier-Gated         time     112.6  lat     73.0ms  mig     17.2GB  hot 0.71
+   FreqTier               time     153.0  lat     38.0ms  mig     76.2GB  hot 0.80
+   LRU                    time     348.6  lat      4.6ms  mig    451.2GB  hot 0.97
+   Static                 time     173.5  lat    186.9ms  mig      0.0GB  hot 0.15
+   Oracle                 time     157.9  lat      3.8ms  mig     89.8GB  hot 0.95
+saved

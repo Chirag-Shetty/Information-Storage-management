@@ -34,3 +34,9 @@ Scenario, seed and fast-tier size are selectable. Page screenshots: `results/fig
 * All workloads are synthetic; real CIFAR-10/ImageNet/HF traces are not replayed yet (see `docs/TODO.md`).
 * Tier parameters are simulation assumptions; the data-loading-bound compute regime is a choice (sensitivity in `docs/RESULTS.md`).
 * No claim is made that the approach beats fixed type rules in all regimes: it does not (see RESULTS §3, §5, §9).
+
+
+## Update (v2): real-trace evaluation and book chapter
+* New: economic state encoding, baselines `PredGreedy` / `FreqTier-Gated`, second workload generator (`g13/workload_shift.py`), real-trace adapters (`g13/realtrace.py`), warm-start adaptation (`g13/adapt.py`).
+* Real data: `scripts/fetch_data.py`, `scripts/collect_ml_trace.py` (real PyTorch run), `scripts/run_real.py`, `scripts/analyze_real.py`; tables in `results/tables/E4_*`, `E5_*`.
+* Chapter: `docs/chapter/` (build with `python scripts/build_chapter.py`); see `docs/SUBMISSION_NOTES.md`. `docs/RESULTS.md` is the superseded first iteration (kept in `archive_v1/`).

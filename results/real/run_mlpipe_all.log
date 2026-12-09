@@ -1,0 +1,91 @@
+[ml_pipeline_log_s0_cpu] T=3900 units=168 total=0.57GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 156s
+   Ours-zeroshot          time     213.4  lat      7.4ms  mig      2.8GB  hot 0.44
+   Ours                   time     210.4  lat      2.9ms  mig      1.7GB  hot 0.50
+   PredGreedy             time     212.5  lat      7.7ms  mig      2.9GB  hot 0.49
+   FreqTier-Gated         time     211.5  lat     13.6ms  mig      2.6GB  hot 0.30
+   FreqTier               time     211.3  lat     12.6ms  mig      1.9GB  hot 0.36
+   LRU                    time     209.7  lat      0.9ms  mig      3.0GB  hot 0.93
+   Static                 time     207.0  lat      6.6ms  mig      0.0GB  hot 0.33
+   Oracle                 time     211.0  lat      0.2ms  mig      1.7GB  hot 1.00
+[ml_pipeline_log_s0_accel] T=3900 units=168 total=0.57GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 154s
+   Ours-zeroshot          time      35.3  lat      7.4ms  mig      2.8GB  hot 0.44
+   Ours                   time      28.7  lat      2.9ms  mig      1.7GB  hot 0.50
+   PredGreedy             time      34.9  lat      7.7ms  mig      2.9GB  hot 0.49
+   FreqTier-Gated         time      39.9  lat     13.6ms  mig      2.6GB  hot 0.30
+   FreqTier               time      39.2  lat     12.6ms  mig      1.9GB  hot 0.36
+   LRU                    time      26.8  lat      0.9ms  mig      3.0GB  hot 0.93
+   Static                 time      26.4  lat      6.6ms  mig      0.0GB  hot 0.33
+   Oracle                 time      27.7  lat      0.2ms  mig      1.7GB  hot 1.00
+[ml_pipeline_log_s0_x49accel] T=3900 units=168 total=26.74GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 147s
+   Ours-zeroshot          time     339.7  lat     86.3ms  mig    106.0GB  hot 0.28
+   Ours                   time     234.9  lat     31.7ms  mig    138.5GB  hot 0.59
+   PredGreedy             time     295.9  lat     85.2ms  mig     66.0GB  hot 0.43
+   FreqTier-Gated         time     414.7  lat    115.9ms  mig    127.7GB  hot 0.21
+   FreqTier               time     356.6  lat     95.5ms  mig     90.4GB  hot 0.36
+   LRU                    time     129.9  lat     11.3ms  mig    144.6GB  hot 0.93
+   Static                 time     147.4  lat     62.6ms  mig      0.0GB  hot 0.32
+   Oracle                 time     144.0  lat      5.3ms  mig     85.1GB  hot 1.00
+[ml_pipeline_log_s1_cpu] T=3900 units=168 total=0.57GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 141s
+   Ours-zeroshot          time     212.9  lat      7.4ms  mig      2.6GB  hot 0.44
+   Ours                   time     210.7  lat      3.1ms  mig      1.7GB  hot 0.47
+   PredGreedy             time     212.9  lat      6.2ms  mig      3.2GB  hot 0.50
+   FreqTier-Gated         time     211.5  lat     13.6ms  mig      2.6GB  hot 0.30
+   FreqTier               time     211.3  lat     12.6ms  mig      1.9GB  hot 0.36
+   LRU                    time     209.7  lat      0.9ms  mig      3.0GB  hot 0.93
+   Static                 time     207.0  lat      6.7ms  mig      0.0GB  hot 0.28
+   Oracle                 time     211.0  lat      0.2ms  mig      1.7GB  hot 1.00
+[ml_pipeline_log_s1_accel] T=3900 units=168 total=0.57GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 155s
+   Ours-zeroshot          time      35.3  lat      7.4ms  mig      2.7GB  hot 0.44
+   Ours                   time      28.8  lat      3.1ms  mig      1.7GB  hot 0.47
+   PredGreedy             time      33.9  lat      6.2ms  mig      3.2GB  hot 0.50
+   FreqTier-Gated         time      39.9  lat     13.6ms  mig      2.6GB  hot 0.30
+   FreqTier               time      39.2  lat     12.6ms  mig      1.9GB  hot 0.36
+   LRU                    time      26.8  lat      0.9ms  mig      3.0GB  hot 0.93
+   Static                 time      26.5  lat      6.7ms  mig      0.0GB  hot 0.28
+   Oracle                 time      27.7  lat      0.2ms  mig      1.7GB  hot 1.00
+[ml_pipeline_log_s1_x49accel] T=3900 units=168 total=26.74GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 148s
+   Ours-zeroshot          time     353.1  lat     84.7ms  mig    123.3GB  hot 0.29
+   Ours                   time     259.5  lat     40.1ms  mig    146.8GB  hot 0.59
+   PredGreedy             time     294.4  lat     87.3ms  mig     60.6GB  hot 0.42
+   FreqTier-Gated         time     415.8  lat    116.2ms  mig    127.8GB  hot 0.21
+   FreqTier               time     356.6  lat     95.5ms  mig     90.4GB  hot 0.36
+   LRU                    time     129.4  lat     11.3ms  mig    144.4GB  hot 0.93
+   Static                 time     150.5  lat     64.0ms  mig      0.0GB  hot 0.26
+   Oracle                 time     144.0  lat      5.3ms  mig     85.1GB  hot 1.00
+[ml_pipeline_log_s2_cpu] T=3900 units=168 total=0.57GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 151s
+   Ours-zeroshot          time     212.8  lat      7.5ms  mig      2.5GB  hot 0.44
+   Ours                   time     210.7  lat      3.5ms  mig      1.8GB  hot 0.53
+   PredGreedy             time     212.6  lat      9.0ms  mig      2.8GB  hot 0.46
+   FreqTier-Gated         time     211.4  lat     13.4ms  mig      2.6GB  hot 0.31
+   FreqTier               time     211.3  lat     12.5ms  mig      1.9GB  hot 0.36
+   LRU                    time     209.6  lat      0.9ms  mig      2.9GB  hot 0.93
+   Static                 time     207.0  lat      6.8ms  mig      0.0GB  hot 0.27
+   Oracle                 time     211.0  lat      0.2ms  mig      1.7GB  hot 1.00
+[ml_pipeline_log_s2_accel] T=3900 units=168 total=0.57GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 262s
+   Ours-zeroshot          time      34.6  lat      7.5ms  mig      2.5GB  hot 0.44
+   Ours                   time      29.6  lat      3.5ms  mig      1.8GB  hot 0.53
+   PredGreedy             time      36.9  lat      9.0ms  mig      2.8GB  hot 0.46
+   FreqTier-Gated         time      39.5  lat     13.4ms  mig      2.6GB  hot 0.31
+   FreqTier               time      39.0  lat     12.5ms  mig      1.9GB  hot 0.36
+   LRU                    time      26.7  lat      0.9ms  mig      2.9GB  hot 0.93
+   Static                 time      26.6  lat      6.8ms  mig      0.0GB  hot 0.27
+   Oracle                 time      27.7  lat      0.2ms  mig      1.7GB  hot 1.00
+[ml_pipeline_log_s2_x49accel] T=3900 units=168 total=26.74GB reads=5890 | adaptation window 1550 ticks, eval window 2350
+   done in 1867s
+   Ours-zeroshot          time     349.0  lat     86.5ms  mig    114.4GB  hot 0.28
+   Ours                   time     248.9  lat     37.3ms  mig    139.7GB  hot 0.54
+   PredGreedy             time     294.4  lat     89.4ms  mig     56.6GB  hot 0.40
+   FreqTier-Gated         time     416.1  lat    116.6ms  mig    127.4GB  hot 0.21
+   FreqTier               time     354.9  lat     95.0ms  mig     90.1GB  hot 0.36
+   LRU                    time     126.0  lat     11.0ms  mig    142.3GB  hot 0.93
+   Static                 time     150.8  lat     64.1ms  mig      0.0GB  hot 0.27
+   Oracle                 time     144.0  lat      5.3ms  mig     85.1GB  hot 1.00
+saved
