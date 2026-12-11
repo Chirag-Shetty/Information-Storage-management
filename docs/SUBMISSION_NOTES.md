@@ -1,6 +1,6 @@
 # Submission notes (book chapter)
 
-Deliverable: `docs/chapter/Chapter_ContextAware_Tiering.docx` (about 12,000 words of body text, 6 figures, 9 tables, 25 references, key terms, appendix).
+Deliverable: `docs/chapter/Chapter_ContextAware_Tiering.docx` (about 12,000 words of body text, 6 figures, 9 tables, 24 references, key terms, appendix).
 Source: `docs/chapter/*.md`; rebuild with `python scripts/build_chapter.py`.
 
 ## Before sending
