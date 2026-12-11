@@ -36,7 +36,7 @@ The reward for a unit-epoch is the negative of what that unit cost. That cost is
 
 ## 4.5 Hysteresis and capacity arbitration
 
-Two controls stop the learned policy from making foolish or wasteful moves.
+Two controls stop the RL agent from making foolish or wasteful moves.
 
 *Hysteresis.* A unit may move only if it has stayed put for at least two epochs since its last move, and only if the new tier's Q-advantage over the current one is at least 0.05 (in reward units, that is, seconds). This prevents flapping when two actions have nearly the same value. In the ablation study it turns out to be the single most effective component (Section 6.2).
 
